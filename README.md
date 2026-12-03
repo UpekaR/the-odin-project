@@ -8,31 +8,35 @@ It serves as a collection of hands-on projects, coding exercises, and technical 
 
 ## Curriculum & Progress
 
-| Course | Status |
-|---|---|
-| Foundations | 🟡 In Progress |
+| Course                    | Status         |
+| ------------------------- | -------------- |
+| Foundations               | 🟡 In Progress |
 | Intermediate HTML and CSS | 🟡 In Progress |
-| JavaScript | ⚪ Upcoming |
-| Advanced HTML and CSS | ⚪ Upcoming |
-| React | ⚪ Upcoming |
-| Databases | ⚪ Upcoming |
-| Node.js | ⚪ Upcoming |
-| Getting Hired | ⚪ Upcoming |
+| JavaScript                | ⚪ Upcoming    |
+| Advanced HTML and CSS     | ⚪ Upcoming    |
+| React                     | ⚪ Upcoming    |
+| Databases                 | ⚪ Upcoming    |
+| Node.js                   | ⚪ Upcoming    |
+| Getting Hired             | ⚪ Upcoming    |
 
 ## Projects
 
 ### Foundations
+
 - Recipes Website
+  ## 🌐 Live Demo: [Explore my recipe collection](https://upekar.github.io/the-odin-project/01-foundations/recipes/)
 - Landing Page
 - Rock Paper Scissors
 - Etch-a-Sketch
 - Calculator
 
 ### Intermediate HTML and CSS
+
 - Sign-up Form
 - Admin Dashboard
 
 ### JavaScript
+
 - Library
 - Tic Tac Toe
 - Restaurant Page
@@ -80,4 +84,4 @@ Information Systems | Software Development | Cybersecurity
 
 ---
 
-*This repository is continuously updated as I progress through the curriculum.*
+_This repository is continuously updated as I progress through the curriculum._
