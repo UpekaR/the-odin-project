@@ -23,6 +23,7 @@ It serves as a collection of hands-on projects, coding exercises, and technical 
 
 ### Foundations
 - Recipes Website
+    ## 🌐 Live Demo: [Explore my recipe collection](https://upekar.github.io/the-odin-project/01-foundations/recipes/)
 - Landing Page
 - Rock Paper Scissors
 - Etch-a-Sketch
