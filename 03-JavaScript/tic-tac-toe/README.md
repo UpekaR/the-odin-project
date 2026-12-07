@@ -140,7 +140,7 @@ functions and Immediately Invoked Function Expressions (IIFEs).
 
 ## 🌐 Live Demo
 
-[Play XOXO](https://upekar.github.io/the-odin-project/03-javascript/tic-tac-toe/)
+[Play XOXO](https://upekar.github.io/the-odin-project/03-JavaScript/tic-tac-toe/)
 
 ---
 
