@@ -40,37 +40,20 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 ### JavaScript
 
-<<<<<<< HEAD
-| Project                                                    | Status       | Live Demo                                                                                |
-| ---------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------------- |
-| [Library — Upeka's Reading Room](./03-JavaScript/library/) | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-javascript/library/) |
-| [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)         | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-javascript/tic-tac-toe/)        |
-| Restaurant Page                                            | ⚪ Upcoming  | —                                                                                        |
-| Todo List                                                  | ⚪ Upcoming  | —                                                                                        |
-| Weather App                                                | ⚪ Upcoming  | —                                                                                        |
-| Recursion                                                  | ⚪ Upcoming  | —                                                                                        |
-| Linked Lists                                               | ⚪ Upcoming  | —                                                                                        |
-| HashMap                                                    | ⚪ Upcoming  | —                                                                                        |
-| Binary Search Trees                                        | ⚪ Upcoming  | —                                                                                        |
-| Knights Travails                                           | ⚪ Upcoming  | —                                                                                        |
-| Testing Practice                                           | ⚪ Upcoming  | —                                                                                        |
-| Battleship                                                 | ⚪ Upcoming  | —                                                                                        |
-=======
-| Project                                                              | Status       | Live Demo                                                                                |
-| -------------------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------------- |
-| [Library — Upeka's Reading Room](./03-JavaScript/library/)           | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-JavaScript/library/) |
-| [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)                   | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-JavaScript/tic-tac-toe/)        |
-| [Restaurant Page — Ceylon & Spice](./03-JavaScript/restaurant-page/) | 🟢 Completed | Deployment pending                                                                       |
-| Todo List                                                            | ⚪ Upcoming  | —                                                                                        |
-| Weather App                                                          | ⚪ Upcoming  | —                                                                                        |
-| Recursion                                                            | ⚪ Upcoming  | —                                                                                        |
-| Linked Lists                                                         | ⚪ Upcoming  | —                                                                                        |
-| HashMap                                                              | ⚪ Upcoming  | —                                                                                        |
-| Binary Search Trees                                                  | ⚪ Upcoming  | —                                                                                        |
-| Knights Travails                                                     | ⚪ Upcoming  | —                                                                                        |
-| Testing Practice                                                     | ⚪ Upcoming  | —                                                                                        |
-| Battleship                                                           | ⚪ Upcoming  | —                                                                                        |
->>>>>>> 254f76f (Add Ceylon and Spice restaurant project and update documentation)
+| Project                                                              | Status       | Live Demo                                                                                               |
+| -------------------------------------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------- |
+| [Library — Upeka's Reading Room](./03-JavaScript/library/)           | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-JavaScript/library/)                |
+| [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)                   | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-JavaScript/tic-tac-toe/)                       |
+| [Restaurant Page — Ceylon & Spice](./03-JavaScript/restaurant-page/) | 🟢 Completed | [Explore Ceylon & Spice](https://upekar.github.io/the-odin-project/03-JavaScript/restaurant-page/dist/) |
+| Todo List                                                            | ⚪ Upcoming  | —                                                                                                       |
+| Weather App                                                          | ⚪ Upcoming  | —                                                                                                       |
+| Recursion                                                            | ⚪ Upcoming  | —                                                                                                       |
+| Linked Lists                                                         | ⚪ Upcoming  | —                                                                                                       |
+| HashMap                                                              | ⚪ Upcoming  | —                                                                                                       |
+| Binary Search Trees                                                  | ⚪ Upcoming  | —                                                                                                       |
+| Knights Travails                                                     | ⚪ Upcoming  | —                                                                                                       |
+| Testing Practice                                                     | ⚪ Upcoming  | —                                                                                                       |
+| Battleship                                                           | ⚪ Upcoming  | —                                                                                                       |
 
 ## Technologies & Tools
 
@@ -116,6 +99,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 - CSS Loader and Style Loader
 - Webpack Asset Modules
 - Image Asset Management
+- Lazy Loading
 - Development and Production Builds
 - Git and GitHub
 - GitHub Pages
@@ -143,7 +127,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Dependency and package management
 - Module bundling and asset management
 - Development and production build configuration
-- Git ignore configuration for dependencies and generated files
+- Git ignore configuration
 - Manual testing and testing checklists
 - Browser-based debugging
 - Version control and documentation
