@@ -40,20 +40,20 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 ### JavaScript
 
-| Project             | Status      | Live Demo |
-| ------------------- | ----------- | --------- |
-| Library             | ⚪ Upcoming | —         |
-| Tic Tac Toe         | ⚪ Upcoming | —         |
-| Restaurant Page     | ⚪ Upcoming | —         |
-| Todo List           | ⚪ Upcoming | —         |
-| Weather App         | ⚪ Upcoming | —         |
-| Recursion           | ⚪ Upcoming | —         |
-| Linked Lists        | ⚪ Upcoming | —         |
-| HashMap             | ⚪ Upcoming | —         |
-| Binary Search Trees | ⚪ Upcoming | —         |
-| Knights Travails    | ⚪ Upcoming | —         |
-| Testing Practice    | ⚪ Upcoming | —         |
-| Battleship          | ⚪ Upcoming | —         |
+| Project                                                    | Status       | Live Demo                                                                                |
+| ---------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------------- |
+| [Library — Upeka's Reading Room](./03-javascript/library/) | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-javascript/library/) |
+| Tic Tac Toe                                                | ⚪ Upcoming  | —                                                                                        |
+| Restaurant Page                                            | ⚪ Upcoming  | —                                                                                        |
+| Todo List                                                  | ⚪ Upcoming  | —                                                                                        |
+| Weather App                                                | ⚪ Upcoming  | —                                                                                        |
+| Recursion                                                  | ⚪ Upcoming  | —                                                                                        |
+| Linked Lists                                               | ⚪ Upcoming  | —                                                                                        |
+| HashMap                                                    | ⚪ Upcoming  | —                                                                                        |
+| Binary Search Trees                                        | ⚪ Upcoming  | —                                                                                        |
+| Knights Travails                                           | ⚪ Upcoming  | —                                                                                        |
+| Testing Practice                                           | ⚪ Upcoming  | —                                                                                        |
+| Battleship                                                 | ⚪ Upcoming  | —                                                                                        |
 
 ## Technologies & Tools
 
@@ -66,9 +66,14 @@ It serves as a collection of hands-on projects and technical implementations, re
 - CSS Custom Properties
 - Responsive Web Design
 - DOM Manipulation
-- Event Handling
+- Event Handling and Event Delegation
+- Object Constructors and Prototypes
+- Object Methods
+- Array Manipulation
 - LocalStorage
+- JSON Serialization
 - HTML Forms and Native Validation
+- HTML Dialogs and Modals
 - SVG and Lucide Icons
 - Google Fonts
 - Git and GitHub
@@ -89,6 +94,8 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Develop practical full-stack web development skills.
 - Build responsive, accessible, and maintainable web applications.
 - Strengthen algorithmic thinking and problem-solving abilities.
+- Apply object-oriented programming principles.
+- Understand the separation of data, logic and presentation.
 - Apply modern software engineering principles.
 - Transform creative ideas into functional web applications.
 - Build a comprehensive portfolio through hands-on projects.
