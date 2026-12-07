@@ -4,51 +4,56 @@
 
 This repository documents my full-stack web development journey through [The Odin Project](https://www.theodinproject.com/), an open-source, project-based curriculum designed to develop practical software development skills.
 
-It serves as a collection of hands-on projects, coding exercises, and technical implementations, reflecting my continuous learning and progression as a developer.
+It serves as a collection of hands-on projects and technical implementations, reflecting my continuous learning and progression as a developer.
 
 ## Curriculum & Progress
 
-| Course                    | Status         |
-| ------------------------- | -------------- |
-| Foundations               | 🟡 In Progress |
+| Course | Status |
+| --- | --- |
+| Foundations | 🟡 In Progress |
 | Intermediate HTML and CSS | 🟡 In Progress |
-| JavaScript                | ⚪ Upcoming    |
-| Advanced HTML and CSS     | ⚪ Upcoming    |
-| React                     | ⚪ Upcoming    |
-| Databases                 | ⚪ Upcoming    |
-| Node.js                   | ⚪ Upcoming    |
-| Getting Hired             | ⚪ Upcoming    |
+| JavaScript | ⚪ Upcoming |
+| Advanced HTML and CSS | ⚪ Upcoming |
+| React | ⚪ Upcoming |
+| Databases | ⚪ Upcoming |
+| Node.js | ⚪ Upcoming |
+| Getting Hired | ⚪ Upcoming |
 
 ## Projects
 
 ### Foundations
 
-- Recipes Website
-  ## 🌐 Live Demo: [Explore my recipe collection](https://upekar.github.io/the-odin-project/01-foundations/recipes/)
-- Landing Page
-- Rock Paper Scissors
-- Etch-a-Sketch
-- Calculator
+| Project | Status | Live Demo |
+| --- | --- | --- |
+| [Recipes Website](./01-foundations/recipes/) | 🟢 Completed | [Explore Recipes](https://upekar.github.io/the-odin-project/01-foundations/recipes/) |
+| [Landing Page — OpenPath](./01-foundations/landing-page/) | 🟢 Completed | [Explore OpenPath](https://upekar.github.io/the-odin-project/01-foundations/landing-page/) |
+| Rock Paper Scissors | ⚪ Upcoming | — |
+| Etch-a-Sketch | ⚪ Upcoming | — |
+| Calculator | ⚪ Upcoming | — |
 
 ### Intermediate HTML and CSS
 
-- Sign-up Form
-- Admin Dashboard
+| Project | Status | Live Demo |
+| --- | --- | --- |
+| Sign-up Form | 🟡 In Progress | — |
+| Admin Dashboard | ⚪ Upcoming | — |
 
 ### JavaScript
 
-- Library
-- Tic Tac Toe
-- Restaurant Page
-- Todo List
-- Weather App
-- Recursion
-- Linked Lists
-- HashMap
-- Binary Search Trees
-- Knights Travails
-- Testing Practice
-- Battleship
+| Project | Status | Live Demo |
+| --- | --- | --- |
+| Library | ⚪ Upcoming | — |
+| Tic Tac Toe | ⚪ Upcoming | — |
+| Restaurant Page | ⚪ Upcoming | — |
+| Todo List | ⚪ Upcoming | — |
+| Weather App | ⚪ Upcoming | — |
+| Recursion | ⚪ Upcoming | — |
+| Linked Lists | ⚪ Upcoming | — |
+| HashMap | ⚪ Upcoming | — |
+| Binary Search Trees | ⚪ Upcoming | — |
+| Knights Travails | ⚪ Upcoming | — |
+| Testing Practice | ⚪ Upcoming | — |
+| Battleship | ⚪ Upcoming | — |
 
 ## Technologies & Tools
 
@@ -84,4 +89,4 @@ Information Systems | Software Development | Cybersecurity
 
 ---
 
-_This repository is continuously updated as I progress through the curriculum._
+*This repository is continuously updated as I progress through the curriculum.*
