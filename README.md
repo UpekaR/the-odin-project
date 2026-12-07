@@ -33,10 +33,10 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 ### Intermediate HTML and CSS
 
-| Project         | Status         | Live Demo |
-| --------------- | -------------- | --------- |
-| Sign-up Form    | 🟡 In Progress | —         |
-| Admin Dashboard | ⚪ Upcoming    | —         |
+| Project                                                                  | Status       | Live Demo                                                                                                 |
+| ------------------------------------------------------------------------ | ------------ | --------------------------------------------------------------------------------------------------------- |
+| [Sign-up Form — Ceylon Trails](./02-intermediate-html-css/sign-up-form/) | 🟢 Completed | [Explore Ceylon Trails](https://upekar.github.io/the-odin-project/02-intermediate-html-css/sign-up-form/) |
+| Admin Dashboard                                                          | ⚪ Upcoming  | —                                                                                                         |
 
 ### JavaScript
 
@@ -59,7 +59,10 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 - HTML5 and CSS3
 - JavaScript (ES6+)
+- Flexbox
+- Responsive Web Design
 - Git and GitHub
+- GitHub Pages
 - Visual Studio Code
 - npm and Webpack
 - Jest

@@ -3,107 +3,162 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>WildNorth | Sign Up</title>
+
+		<title>Ceylon Trails | Join the Journey</title>
+
 		<link rel="stylesheet" href="style.css" />
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+		<link
+			href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
 	</head>
+
 	<body>
-		<aside class="sidebar">
-			<div class="brand">
-				<h1>WILDNORTH</h1>
-				<p>Adventure awaits.</p>
-			</div>
-		</aside>
+		<main class="page">
+			<!-- Image sidebar -->
 
-		<main class="main-content">
-			<section class="intro">
-				<h2>The wilderness is calling.</h2>
+			<aside class="sidebar">
+				<div class="brand">
+					<h1>Ceylon Trails</h1>
+					<p>One island. Endless adventures.</p>
+				</div>
 
-				<p>
-					Escape the ordinary. Discover hidden trails, breathtaking landscapes
-					and unforgettable adventures.
-				</p>
+				<div class="image-credit">Sri Lanka — Illustrated Travel Map</div>
+			</aside>
 
-				<p>Sign up and begin your journey.</p>
-			</section>
+			<!-- Sign-up section -->
 
-			<form action="#" method="post">
-				<section class="form-section">
-					<h2>Let's get started!</h2>
+			<section class="signup">
+				<div class="intro">
+					<span class="eyebrow">WELCOME TO THE ISLAND</span>
 
-					<div class="form-grid">
-						<div class="form-group">
-							<label for="first-name">First Name</label>
-							<input
-								type="text"
-								id="first-name"
-								name="first-name"
-								autocomplete="given-name"
-								required
-							/>
-						</div>
-
-						<div class="form-group">
-							<label for="last-name">Last Name</label>
-							<input
-								type="text"
-								id="last-name"
-								name="last-name"
-								autocomplete="family-name"
-								required
-							/>
-						</div>
-
-						<div class="form-group">
-							<label for="email">Email</label>
-							<input
-								type="email"
-								id="email"
-								name="email"
-								autocomplete="email"
-								required
-							/>
-						</div>
-
-						<div class="form-group">
-							<label for="phone">Phone Number</label>
-							<input type="tel" id="phone" name="phone" autocomplete="tel" />
-						</div>
-
-						<div class="form-group">
-							<label for="password">Password</label>
-							<input
-								type="password"
-								id="password"
-								name="password"
-								minlength="8"
-								autocomplete="new-password"
-								required
-							/>
-						</div>
-
-						<div class="form-group">
-							<label for="confirm-password"> Confirm Password </label>
-							<input
-								type="password"
-								id="confirm-password"
-								name="confirm-password"
-								minlength="8"
-								autocomplete="new-password"
-								required
-							/>
-						</div>
-					</div>
-				</section>
-
-				<section class="form-actions">
-					<button type="submit">Create Account</button>
+					<h2>Every journey begins<br />with a little curiosity.</h2>
 
 					<p>
-						Already have an account?
-						<a href="#">Log in</a>
+						From misty tea-covered mountains and ancient kingdoms to golden
+						beaches and hidden villages, Sri Lanka is an island full of stories
+						waiting to be discovered.
 					</p>
-				</section>
-			</form>
+
+					<p>
+						Join our community of curious travellers and discover the beauty of
+						Ceylon, one adventure at a time.
+					</p>
+
+					<p class="highlight">Your next adventure starts here.</p>
+				</div>
+
+				<form action="#" method="post">
+					<div class="form-section">
+						<h3>Join the journey!</h3>
+
+						<p class="form-description">
+							Create your account to start exploring.
+						</p>
+
+						<div class="form-row">
+							<div class="form-group">
+								<label for="first-name">First Name</label>
+								<input
+									type="text"
+									id="first-name"
+									name="first_name"
+									autocomplete="given-name"
+									placeholder="First name"
+									required
+								/>
+							</div>
+
+							<div class="form-group">
+								<label for="last-name">Last Name</label>
+								<input
+									type="text"
+									id="last-name"
+									name="last_name"
+									autocomplete="family-name"
+									placeholder="Last name"
+									required
+								/>
+							</div>
+						</div>
+
+						<div class="form-row">
+							<div class="form-group">
+								<label for="email">Email Address</label>
+								<input
+									type="email"
+									id="email"
+									name="email"
+									autocomplete="email"
+									placeholder="you@example.com"
+									required
+								/>
+							</div>
+
+							<div class="form-group">
+								<label for="phone">Phone Number</label>
+								<input
+									type="tel"
+									id="phone"
+									name="phone"
+									autocomplete="tel"
+									placeholder="+94 77 123 4567"
+								/>
+							</div>
+						</div>
+
+						<div class="form-row">
+							<div class="form-group">
+								<label for="password">Password</label>
+								<input
+									type="password"
+									id="password"
+									name="password"
+									autocomplete="new-password"
+									minlength="8"
+									placeholder="At least 8 characters"
+									required
+								/>
+							</div>
+
+							<div class="form-group">
+								<label for="confirm-password"> Confirm Password </label>
+								<input
+									type="password"
+									id="confirm-password"
+									name="confirm_password"
+									autocomplete="new-password"
+									minlength="8"
+									placeholder="Repeat your password"
+									required
+								/>
+							</div>
+						</div>
+
+						<p class="password-hint">
+							Your password must contain at least 8 characters.
+						</p>
+					</div>
+
+					<div class="form-actions">
+						<button type="submit" class="create-account">Create Account</button>
+
+						<p class="login">
+							Already part of the adventure?
+							<a href="#">Log in</a>
+						</p>
+					</div>
+				</form>
+
+				<footer>
+					Inspired by the island. Built with curiosity by Upeka.
+					<span>🇱🇰</span>
+				</footer>
+			</section>
 		</main>
 	</body>
 </html>
