@@ -11,8 +11,8 @@ It serves as a collection of hands-on projects and technical implementations, re
 | Course                    | Status         |
 | ------------------------- | -------------- |
 | Foundations               | 🟢 Completed   |
-| Intermediate HTML and CSS | 🟡 In Progress |
-| JavaScript                | ⚪ Upcoming    |
+| Intermediate HTML and CSS | 🟢 Completed   |
+| JavaScript                | 🟡 In Progress |
 | Advanced HTML and CSS     | ⚪ Upcoming    |
 | React                     | ⚪ Upcoming    |
 | Databases                 | ⚪ Upcoming    |
@@ -36,7 +36,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 | Project                                                                  | Status       | Live Demo                                                                                                 |
 | ------------------------------------------------------------------------ | ------------ | --------------------------------------------------------------------------------------------------------- |
 | [Sign-up Form — Ceylon Trails](./02-intermediate-html-css/sign-up-form/) | 🟢 Completed | [Explore Ceylon Trails](https://upekar.github.io/the-odin-project/02-intermediate-html-css/sign-up-form/) |
-| Admin Dashboard                                                          | ⚪ Upcoming  | —                                                                                                         |
+| [Admin Dashboard — LifeOS](./02-intermediate-html-css/admin-dashboard/)  | 🟢 Completed | [Explore LifeOS](https://upekar.github.io/the-odin-project/02-intermediate-html-css/admin-dashboard/)     |
 
 ### JavaScript
 
@@ -57,17 +57,31 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 ## Technologies & Tools
 
+### Applied Technologies
+
 - HTML5 and CSS3
 - JavaScript (ES6+)
-- Flexbox
+- CSS Flexbox
+- CSS Grid
+- CSS Custom Properties
 - Responsive Web Design
+- DOM Manipulation
+- Event Handling
+- LocalStorage
+- HTML Forms and Native Validation
+- SVG and Lucide Icons
+- Google Fonts
 - Git and GitHub
 - GitHub Pages
 - Visual Studio Code
+
+### Upcoming Technologies
+
 - npm and Webpack
 - Jest
 - React
 - Node.js
+- Express.js
 - PostgreSQL
 
 ## Learning Objectives
@@ -76,6 +90,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Build responsive, accessible, and maintainable web applications.
 - Strengthen algorithmic thinking and problem-solving abilities.
 - Apply modern software engineering principles.
+- Transform creative ideas into functional web applications.
 - Build a comprehensive portfolio through hands-on projects.
 
 ## Learning Resource

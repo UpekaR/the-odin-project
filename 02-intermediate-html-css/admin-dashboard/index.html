@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>LifeOS | Personal Workspace</title>
+
+		<link rel="stylesheet" href="style.css" />
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+
+		<script
+			src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"
+			defer
+		></script>
+		<script src="script.js" defer></script>
+	</head>
+
+	<body>
+		<div class="dashboard">
+			<!-- Sidebar -->
+
+			<aside class="sidebar">
+				<a href="#overview" class="brand">
+					<div class="brand-icon">
+						<i data-lucide="layers"></i>
+					</div>
+
+					<div>
+						<h1>LifeOS<span>.</span></h1>
+						<p>Personal workspace</p>
+					</div>
+				</a>
+
+				<nav class="navigation">
+					<p class="nav-heading">WORKSPACE</p>
+
+					<a href="#overview" class="nav-link active">
+						<i data-lucide="layout-dashboard"></i>
+						Overview
+					</a>
+
+					<a href="#schedule" class="nav-link">
+						<i data-lucide="calendar-days"></i>
+						My Schedule
+					</a>
+
+					<a href="#tasks" class="nav-link">
+						<i data-lucide="list-todo"></i>
+						My Tasks
+					</a>
+
+					<a href="#life-areas" class="nav-link">
+						<i data-lucide="target"></i>
+						My Goals
+					</a>
+
+					<p class="nav-heading">MY LIFE</p>
+
+					<div id="category-navigation"></div>
+				</nav>
+
+				<div class="sidebar-bottom">
+					<button id="theme-toggle" class="nav-link">
+						<i data-lucide="moon"></i>
+						<span>Dark mode</span>
+					</button>
+
+					<div class="sidebar-profile">
+						<div class="avatar">UR</div>
+						<div>
+							<strong>Upeka Rathnayaka</strong>
+							<p>Personal account</p>
+						</div>
+					</div>
+				</div>
+			</aside>
+
+			<!-- Header -->
+
+			<header class="header">
+				<div class="search-box">
+					<i data-lucide="search"></i>
+
+					<input
+						type="search"
+						id="search-input"
+						placeholder="Search your workspace..."
+						aria-label="Search workspace"
+					/>
+				</div>
+
+				<div class="header-actions">
+					<span id="current-date"></span>
+
+					<button class="primary-button" id="new-task">
+						<i data-lucide="plus"></i>
+						New task
+					</button>
+
+					<div class="avatar">UR</div>
+				</div>
+			</header>
+
+			<!-- Main content -->
+
+			<main class="main-content" id="overview">
+				<section class="welcome">
+					<div>
+						<p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+
+						<h2 id="greeting">Hello, Upeka!</h2>
+
+						<p>Building the life I want, one day at a time.</p>
+					</div>
+
+					<button class="secondary-button" id="new-event">
+						<i data-lucide="calendar-plus"></i>
+						Schedule activity
+					</button>
+				</section>
+
+				<!-- Overview statistics -->
+
+				<section class="stats-grid">
+					<article class="stat-card">
+						<div class="stat-icon purple">
+							<i data-lucide="list-todo"></i>
+						</div>
+
+						<p>Total tasks</p>
+						<h3 id="total-tasks">0</h3>
+						<span>Everything on your list</span>
+					</article>
+
+					<article class="stat-card">
+						<div class="stat-icon green">
+							<i data-lucide="check-circle"></i>
+						</div>
+
+						<p>Completed tasks</p>
+						<h3 id="completed-tasks">0</h3>
+						<span>Small wins matter</span>
+					</article>
+
+					<article class="stat-card">
+						<div class="stat-icon blue">
+							<i data-lucide="clock"></i>
+						</div>
+
+						<p>Weekly planned hours</p>
+						<h3 id="planned-hours">0h</h3>
+						<span>Time invested in yourself</span>
+					</article>
+
+					<article class="stat-card">
+						<div class="stat-icon orange">
+							<i data-lucide="target"></i>
+						</div>
+
+						<p>Life areas</p>
+						<h3 id="category-count">0</h3>
+						<span>One balanced life</span>
+					</article>
+				</section>
+
+				<!-- Projects and right panel -->
+
+				<div class="workspace-grid">
+					<section id="life-areas">
+						<div class="section-heading">
+							<div>
+								<h2>My life areas</h2>
+								<p>Make progress in what matters.</p>
+							</div>
+
+							<button
+								class="icon-button"
+								id="new-category"
+								aria-label="Add category"
+								title="Add category"
+							>
+								<i data-lucide="plus"></i>
+							</button>
+						</div>
+
+						<div class="projects-grid" id="projects-grid"></div>
+					</section>
+
+					<aside class="right-panel">
+						<section class="panel">
+							<div class="section-heading">
+								<h2>Announcements</h2>
+								<i data-lucide="megaphone"></i>
+							</div>
+
+							<div class="announcement">
+								<h4>Welcome to LifeOS!</h4>
+								<p>
+									Your goals, tasks and schedule now have a place to call home.
+								</p>
+							</div>
+
+							<div class="announcement">
+								<h4>Weekly reset</h4>
+								<p>Review your progress and plan the upcoming week.</p>
+							</div>
+
+							<div class="announcement">
+								<h4>Progress over perfection</h4>
+								<p>Consistency matters more than doing everything perfectly.</p>
+							</div>
+						</section>
+
+						<section class="panel">
+							<div class="section-heading">
+								<h2>Upcoming deadlines</h2>
+								<i data-lucide="calendar-clock"></i>
+							</div>
+
+							<div id="deadlines-list"></div>
+						</section>
+
+						<section class="panel">
+							<div class="section-heading">
+								<h2>Trending focus</h2>
+								<i data-lucide="trending-up"></i>
+							</div>
+
+							<div id="focus-list"></div>
+						</section>
+
+						<section class="quote-panel">
+							<i data-lucide="sparkles"></i>
+
+							<p>
+								"The secret of your future is hidden in your daily routine."
+							</p>
+
+							<span>A little progress every day.</span>
+						</section>
+					</aside>
+				</div>
+
+				<!-- Weekly calendar -->
+
+				<section class="schedule-section" id="schedule">
+					<div class="section-heading">
+						<div>
+							<h2>My schedule</h2>
+							<p>Make time for the things that matter.</p>
+						</div>
+
+						<button class="primary-button" id="add-schedule">
+							<i data-lucide="plus"></i>
+							Add activity
+						</button>
+					</div>
+
+					<div class="calendar-panel">
+						<div class="calendar-toolbar">
+							<div class="week-navigation">
+								<button
+									class="icon-button"
+									id="previous-week"
+									aria-label="Previous week"
+								>
+									<i data-lucide="chevron-left"></i>
+								</button>
+
+								<h3 id="week-label"></h3>
+
+								<button
+									class="icon-button"
+									id="next-week"
+									aria-label="Next week"
+								>
+									<i data-lucide="chevron-right"></i>
+								</button>
+							</div>
+
+							<button class="secondary-button" id="today-button">Today</button>
+						</div>
+
+						<div class="calendar-scroll">
+							<div class="calendar-grid" id="calendar-grid"></div>
+						</div>
+
+						<div class="calendar-legend" id="calendar-legend"></div>
+					</div>
+				</section>
+
+				<!-- Task manager -->
+
+				<section class="tasks-section" id="tasks">
+					<div class="section-heading">
+						<div>
+							<h2>My tasks</h2>
+							<p>One task at a time.</p>
+						</div>
+
+						<button class="primary-button" id="add-task">
+							<i data-lucide="plus"></i>
+							Add task
+						</button>
+					</div>
+
+					<div class="task-panel">
+						<div class="task-filters">
+							<button class="filter-button active" data-filter="all">
+								All tasks
+							</button>
+
+							<button class="filter-button" data-filter="pending">
+								Pending
+							</button>
+
+							<button class="filter-button" data-filter="completed">
+								Completed
+							</button>
+						</div>
+
+						<div id="task-list"></div>
+					</div>
+				</section>
+
+				<footer>
+					<p>LifeOS v1.0 — One life. One workspace.</p>
+					<p>Designed and developed by Upeka Rathnayaka.</p>
+				</footer>
+			</main>
+		</div>
+
+		<!-- Task dialog -->
+
+		<dialog id="task-dialog">
+			<form id="task-form">
+				<div class="dialog-heading">
+					<h2 id="task-dialog-title">New task</h2>
+
+					<button
+						type="button"
+						class="icon-button close-dialog"
+						aria-label="Close"
+					>
+						<i data-lucide="x"></i>
+					</button>
+				</div>
+
+				<label for="task-title">Task name</label>
+				<input
+					id="task-title"
+					type="text"
+					placeholder="What needs to be done?"
+					required
+				/>
+
+				<label for="task-category">Category</label>
+				<select id="task-category" required></select>
+
+				<label for="task-date">Deadline</label>
+				<input id="task-date" type="date" />
+
+				<label for="task-priority">Priority</label>
+
+				<select id="task-priority">
+					<option value="Low">Low</option>
+					<option value="Medium" selected>Medium</option>
+					<option value="High">High</option>
+				</select>
+
+				<button type="submit" class="primary-button">Save task</button>
+			</form>
+		</dialog>
+
+		<!-- Schedule dialog -->
+
+		<dialog id="event-dialog">
+			<form id="event-form">
+				<div class="dialog-heading">
+					<h2 id="event-dialog-title">Schedule activity</h2>
+
+					<button
+						type="button"
+						class="icon-button close-dialog"
+						aria-label="Close"
+					>
+						<i data-lucide="x"></i>
+					</button>
+				</div>
+
+				<label for="event-title">Activity name</label>
+				<input
+					id="event-title"
+					type="text"
+					placeholder="What are you planning?"
+					required
+				/>
+
+				<label for="event-category">Category</label>
+				<select id="event-category" required></select>
+
+				<label for="event-date">Date</label>
+				<input id="event-date" type="date" required />
+
+				<div class="form-grid">
+					<div>
+						<label for="event-start">Start time</label>
+						<input id="event-start" type="time" required />
+					</div>
+
+					<div>
+						<label for="event-end">End time</label>
+						<input id="event-end" type="time" required />
+					</div>
+				</div>
+
+				<p class="form-error" id="event-error" role="alert"></p>
+
+				<button type="submit" class="primary-button">Save activity</button>
+
+				<button type="button" class="danger-button" id="delete-event" hidden>
+					Delete activity
+				</button>
+			</form>
+		</dialog>
+
+		<!-- Category dialog -->
+
+		<dialog id="category-dialog">
+			<form id="category-form">
+				<div class="dialog-heading">
+					<h2>New life area</h2>
+
+					<button
+						type="button"
+						class="icon-button close-dialog"
+						aria-label="Close"
+					>
+						<i data-lucide="x"></i>
+					</button>
+				</div>
+
+				<label for="category-name">Category name</label>
+				<input id="category-name" type="text" required />
+
+				<label for="category-description">Description</label>
+				<input id="category-description" type="text" required />
+
+				<label for="category-color">Choose a colour</label>
+				<input id="category-color" type="color" value="#8B5CF6" />
+
+				<button type="submit" class="primary-button">Create category</button>
+			</form>
+		</dialog>
+	</body>
+</html>
