@@ -42,8 +42,8 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 | Project                                                    | Status       | Live Demo                                                                                |
 | ---------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------------- |
-| [Library — Upeka's Reading Room](./03-Javascript/library/) | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-javascript/library/) |
-| [Tic Tac Toe — XOXO](./03-Javascript/tic-tac-toe/)         | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-javascript/tic-tac-toe/)        |
+| [Library — Upeka's Reading Room](./03-JavaScript/library/) | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-javascript/library/) |
+| [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)         | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-javascript/tic-tac-toe/)        |
 | Restaurant Page                                            | ⚪ Upcoming  | —                                                                                        |
 | Todo List                                                  | ⚪ Upcoming  | —                                                                                        |
 | Weather App                                                | ⚪ Upcoming  | —                                                                                        |
