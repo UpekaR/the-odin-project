@@ -10,7 +10,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 | Course                    | Status         |
 | ------------------------- | -------------- |
-| Foundations               | 🟡 In Progress |
+| Foundations               | 🟢 Completed   |
 | Intermediate HTML and CSS | 🟡 In Progress |
 | JavaScript                | ⚪ Upcoming    |
 | Advanced HTML and CSS     | ⚪ Upcoming    |
@@ -29,7 +29,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 | [Landing Page — OpenPath](./01-foundations/landing-page/)    | 🟢 Completed | [Explore OpenPath](https://upekar.github.io/the-odin-project/01-foundations/landing-page/)  |
 | [Rock Paper Scissors](./01-foundations/rock-paper-scissors/) | 🟢 Completed | [Play Game](https://upekar.github.io/the-odin-project/01-foundations/rock-paper-scissors/)  |
 | [Etch-a-Sketch — PixelPad](./01-foundations/etch-a-sketch/)  | 🟢 Completed | [Explore PixelPad](https://upekar.github.io/the-odin-project/01-foundations/etch-a-sketch/) |
-| Calculator                                                   | ⚪ Upcoming  | —                                                                                           |
+| [Calculator — Upeka's Calc](./01-foundations/calculator/)    | 🟢 Completed | [Try Calculator](https://upekar.github.io/the-odin-project/01-foundations/calculator/)      |
 
 ### Intermediate HTML and CSS
 

@@ -35,4 +35,4 @@ DOM manipulation, event listeners, dynamic element creation, Flexbox layouts, us
 
 Part of [The Odin Project](https://www.theodinproject.com/) journey.
 
-_Made with curiosity, code, and a splash of creativity!_ 🌈
+*Made with curiosity, code, and a splash of creativity!* 🌈

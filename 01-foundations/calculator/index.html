@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Upeka's Calc</title>
+		<link rel="stylesheet" href="style.css" />
+		<script src="script.js" defer></script>
+	</head>
+	<body>
+		<main class="calculator">
+			<header>
+				<h1>Upeka's Calc</h1>
+				<p>Digital Calculator</p>
+			</header>
+
+			<div class="screen">
+				<div id="expression"></div>
+				<div id="display">0</div>
+			</div>
+
+			<div class="buttons">
+				<div class="row">
+					<button id="clear" class="utility">AC</button>
+					<button id="backspace" class="utility">⌫</button>
+					<button id="sign" class="utility">+/−</button>
+					<button class="operator" data-operator="/">÷</button>
+				</div>
+
+				<div class="row">
+					<button class="number">7</button>
+					<button class="number">8</button>
+					<button class="number">9</button>
+					<button class="operator" data-operator="*">×</button>
+				</div>
+
+				<div class="row">
+					<button class="number">4</button>
+					<button class="number">5</button>
+					<button class="number">6</button>
+					<button class="operator" data-operator="-">−</button>
+				</div>
+
+				<div class="row">
+					<button class="number">1</button>
+					<button class="number">2</button>
+					<button class="number">3</button>
+					<button class="operator" data-operator="+">+</button>
+				</div>
+
+				<div class="row">
+					<button class="number zero">0</button>
+					<button id="decimal">.</button>
+					<button id="equals">=</button>
+				</div>
+			</div>
+
+			<footer>Made with curiosity and code by Upeka.</footer>
+		</main>
+	</body>
+</html>
