@@ -1,12 +1,28 @@
-# Landing Page 🚀
+# OpenPath 🌍
 
-My little adventure with HTML, CSS and Flexbox!
+Knowledge has no borders.
 
-A recreation of The Odin Project's landing page design,
-with a little extra love for mobile screens.
+A little bit of HTML, a touch of CSS, and a belief that learning should be accessible to everyone!
 
-**Built with:** HTML, CSS and Flexbox.
+My second project from The Odin Project's Foundations course, where web development meets meaningful education.
 
-[Live Demo](https://upekar.github.io/the-odin-project/01-foundations/landing-page/)
+## 🛠️ Built With
 
-*One div at a time.*
+- HTML5
+- CSS3
+- Flexbox
+- Media Queries
+
+## 📚 What I Learned
+
+Flexbox layouts, responsive design, typography, image styling, and creating a structured landing page.
+
+## 🌐 Live Demo
+
+[Explore OpenPath](https://upekar.github.io/the-odin-project/01-foundations/landing-page/)
+
+---
+
+Part of [The Odin Project](https://www.theodinproject.com/) journey.
+
+_Made with curiosity, code, and a love for learning!_ 💙
