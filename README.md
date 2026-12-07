@@ -8,52 +8,52 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 ## Curriculum & Progress
 
-| Course | Status |
-| --- | --- |
-| Foundations | 🟡 In Progress |
+| Course                    | Status         |
+| ------------------------- | -------------- |
+| Foundations               | 🟡 In Progress |
 | Intermediate HTML and CSS | 🟡 In Progress |
-| JavaScript | ⚪ Upcoming |
-| Advanced HTML and CSS | ⚪ Upcoming |
-| React | ⚪ Upcoming |
-| Databases | ⚪ Upcoming |
-| Node.js | ⚪ Upcoming |
-| Getting Hired | ⚪ Upcoming |
+| JavaScript                | ⚪ Upcoming    |
+| Advanced HTML and CSS     | ⚪ Upcoming    |
+| React                     | ⚪ Upcoming    |
+| Databases                 | ⚪ Upcoming    |
+| Node.js                   | ⚪ Upcoming    |
+| Getting Hired             | ⚪ Upcoming    |
 
 ## Projects
 
 ### Foundations
 
-| Project | Status | Live Demo |
-| --- | --- | --- |
-| [Recipes Website](./01-foundations/recipes/) | 🟢 Completed | [Explore Recipes](https://upekar.github.io/the-odin-project/01-foundations/recipes/) |
-| [Landing Page — OpenPath](./01-foundations/landing-page/) | 🟢 Completed | [Explore OpenPath](https://upekar.github.io/the-odin-project/01-foundations/landing-page/) |
-| Rock Paper Scissors | ⚪ Upcoming | — |
-| Etch-a-Sketch | ⚪ Upcoming | — |
-| Calculator | ⚪ Upcoming | — |
+| Project                                                      | Status       | Live Demo                                                                                  |
+| ------------------------------------------------------------ | ------------ | ------------------------------------------------------------------------------------------ |
+| [Recipes Website](./01-foundations/recipes/)                 | 🟢 Completed | [Explore Recipes](https://upekar.github.io/the-odin-project/01-foundations/recipes/)       |
+| [Landing Page — OpenPath](./01-foundations/landing-page/)    | 🟢 Completed | [Explore OpenPath](https://upekar.github.io/the-odin-project/01-foundations/landing-page/) |
+| [Rock Paper Scissors](./01-foundations/rock-paper-scissors/) | 🟢 Completed | [Play Game](https://upekar.github.io/the-odin-project/01-foundations/rock-paper-scissors/) |
+| Etch-a-Sketch                                                | ⚪ Upcoming  | —                                                                                          |
+| Calculator                                                   | ⚪ Upcoming  | —                                                                                          |
 
 ### Intermediate HTML and CSS
 
-| Project | Status | Live Demo |
-| --- | --- | --- |
-| Sign-up Form | 🟡 In Progress | — |
-| Admin Dashboard | ⚪ Upcoming | — |
+| Project         | Status         | Live Demo |
+| --------------- | -------------- | --------- |
+| Sign-up Form    | 🟡 In Progress | —         |
+| Admin Dashboard | ⚪ Upcoming    | —         |
 
 ### JavaScript
 
-| Project | Status | Live Demo |
-| --- | --- | --- |
-| Library | ⚪ Upcoming | — |
-| Tic Tac Toe | ⚪ Upcoming | — |
-| Restaurant Page | ⚪ Upcoming | — |
-| Todo List | ⚪ Upcoming | — |
-| Weather App | ⚪ Upcoming | — |
-| Recursion | ⚪ Upcoming | — |
-| Linked Lists | ⚪ Upcoming | — |
-| HashMap | ⚪ Upcoming | — |
-| Binary Search Trees | ⚪ Upcoming | — |
-| Knights Travails | ⚪ Upcoming | — |
-| Testing Practice | ⚪ Upcoming | — |
-| Battleship | ⚪ Upcoming | — |
+| Project             | Status      | Live Demo |
+| ------------------- | ----------- | --------- |
+| Library             | ⚪ Upcoming | —         |
+| Tic Tac Toe         | ⚪ Upcoming | —         |
+| Restaurant Page     | ⚪ Upcoming | —         |
+| Todo List           | ⚪ Upcoming | —         |
+| Weather App         | ⚪ Upcoming | —         |
+| Recursion           | ⚪ Upcoming | —         |
+| Linked Lists        | ⚪ Upcoming | —         |
+| HashMap             | ⚪ Upcoming | —         |
+| Binary Search Trees | ⚪ Upcoming | —         |
+| Knights Travails    | ⚪ Upcoming | —         |
+| Testing Practice    | ⚪ Upcoming | —         |
+| Battleship          | ⚪ Upcoming | —         |
 
 ## Technologies & Tools
 
@@ -89,4 +89,4 @@ Information Systems | Software Development | Cybersecurity
 
 ---
 
-*This repository is continuously updated as I progress through the curriculum.*
+_This repository is continuously updated as I progress through the curriculum._
