@@ -51,7 +51,7 @@ a few extra features to make it my own.
 
 ## 🌐 Live Demo
 
-[Explore Upeka's Reading Room](https://upekar.github.io/the-odin-project/03-javascript/library/)
+[Explore Upeka's Reading Room](https://upekar.github.io/the-odin-project/03-JavaScript/library/)
 
 ---
 
