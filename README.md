@@ -43,7 +43,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 | Project                                                    | Status       | Live Demo                                                                                |
 | ---------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------------- |
 | [Library — Upeka's Reading Room](./03-javascript/library/) | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-javascript/library/) |
-| Tic Tac Toe                                                | ⚪ Upcoming  | —                                                                                        |
+| [Tic Tac Toe — XOXO](./03-javascript/tic-tac-toe/)         | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-javascript/tic-tac-toe/)        |
 | Restaurant Page                                            | ⚪ Upcoming  | —                                                                                        |
 | Todo List                                                  | ⚪ Upcoming  | —                                                                                        |
 | Weather App                                                | ⚪ Upcoming  | —                                                                                        |
@@ -70,6 +70,16 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Object Constructors and Prototypes
 - Object Methods
 - Array Manipulation
+- Factory Functions
+- Immediately Invoked Function Expressions (IIFEs)
+- JavaScript Closures
+- Module Pattern
+- Encapsulation
+- State Management
+- Recursive Algorithms
+- Minimax Algorithm
+- Asynchronous JavaScript (setTimeout)
+- Web Audio API
 - LocalStorage
 - JSON Serialization
 - HTML Forms and Native Validation
@@ -89,6 +99,18 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Express.js
 - PostgreSQL
 
+## Software Engineering Practices
+
+- Modular application architecture
+- Separation of concerns
+- Object-oriented programming
+- Code readability and maintainability
+- Input validation and error handling
+- Accessibility and responsive design
+- Manual testing and testing checklists
+- Version control and documentation
+- Incremental development
+
 ## Learning Objectives
 
 - Develop practical full-stack web development skills.
@@ -96,6 +118,9 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Strengthen algorithmic thinking and problem-solving abilities.
 - Apply object-oriented programming principles.
 - Understand the separation of data, logic and presentation.
+- Develop modular and reusable software components.
+- Explore classical artificial intelligence and decision-making algorithms.
+- Develop software testing and debugging skills.
 - Apply modern software engineering principles.
 - Transform creative ideas into functional web applications.
 - Build a comprehensive portfolio through hands-on projects.
