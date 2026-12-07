@@ -45,7 +45,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 | [Library — Upeka's Reading Room](./03-JavaScript/library/)           | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-JavaScript/library/)                |
 | [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)                   | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-JavaScript/tic-tac-toe/)                       |
 | [Restaurant Page — Ceylon & Spice](./03-JavaScript/restaurant-page/) | 🟢 Completed | [Explore Ceylon & Spice](https://upekar.github.io/the-odin-project/03-JavaScript/restaurant-page/dist/) |
-| Todo List                                                            | ⚪ Upcoming  | —                                                                                                       |
+| [Todo List — Midnight Focus](./03-JavaScript/todo-list/)             | 🟢 Completed | [Explore Midnight Focus](https://upekar.github.io/the-odin-project/03-JavaScript/todo-list/dist/)       |
 | Weather App                                                          | ⚪ Upcoming  | —                                                                                                       |
 | Recursion                                                            | ⚪ Upcoming  | —                                                                                                       |
 | Linked Lists                                                         | ⚪ Upcoming  | —                                                                                                       |
@@ -70,6 +70,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Dynamic DOM Rendering
 - Event Handling and Event Delegation
 - Object Constructors and Prototypes
+- JavaScript Classes
 - Object Methods
 - Array Manipulation
 - Factory Functions
@@ -81,14 +82,21 @@ It serves as a collection of hands-on projects and technical implementations, re
 - State Management
 - Recursive Algorithms
 - Minimax Algorithm
-- Asynchronous JavaScript (setTimeout)
+- Asynchronous JavaScript
+- JavaScript Timers (setTimeout and setInterval)
+- Date and Time Manipulation
 - Web Audio API
 - LocalStorage
-- JSON Serialization
+- JSON Serialization and Deserialization
+- JSON Data Backup and Restoration
+- File API
+- Blob API and Object URLs
 - HTML Forms and Native Validation
 - HTML Dialogs and Modals
 - Client-side Tab Navigation
 - Data-driven UI Rendering
+- Dynamic Search, Filtering and Sorting
+- CRUD Operations
 - SVG and Lucide Icons
 - Google Fonts
 - npm Package Management
@@ -99,7 +107,6 @@ It serves as a collection of hands-on projects and technical implementations, re
 - CSS Loader and Style Loader
 - Webpack Asset Modules
 - Image Asset Management
-- Lazy Loading
 - Development and Production Builds
 - Git and GitHub
 - GitHub Pages
@@ -122,12 +129,17 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Code readability and maintainability
 - Reusable functions and modules
 - Data-driven application development
+- Application state management
+- CRUD functionality
+- Data persistence and recovery
+- Data serialization and validation
 - Input validation and error handling
+- Defensive programming
 - Accessibility and responsive design
 - Dependency and package management
 - Module bundling and asset management
 - Development and production build configuration
-- Git ignore configuration
+- Git ignore configuration for dependencies and generated files
 - Manual testing and testing checklists
 - Browser-based debugging
 - Version control and documentation
@@ -144,6 +156,8 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Understand modern JavaScript development workflows.
 - Explore dependency management and module bundling.
 - Develop dynamic, data-driven user interfaces.
+- Implement client-side data persistence and recovery.
+- Build interactive productivity and task management applications.
 - Explore classical artificial intelligence and decision-making algorithms.
 - Develop software testing and debugging skills.
 - Apply modern software engineering principles.
