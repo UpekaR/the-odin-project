@@ -23,13 +23,13 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 ### Foundations
 
-| Project                                                      | Status       | Live Demo                                                                                  |
-| ------------------------------------------------------------ | ------------ | ------------------------------------------------------------------------------------------ |
-| [Recipes Website](./01-foundations/recipes/)                 | 🟢 Completed | [Explore Recipes](https://upekar.github.io/the-odin-project/01-foundations/recipes/)       |
-| [Landing Page — OpenPath](./01-foundations/landing-page/)    | 🟢 Completed | [Explore OpenPath](https://upekar.github.io/the-odin-project/01-foundations/landing-page/) |
-| [Rock Paper Scissors](./01-foundations/rock-paper-scissors/) | 🟢 Completed | [Play Game](https://upekar.github.io/the-odin-project/01-foundations/rock-paper-scissors/) |
-| Etch-a-Sketch                                                | ⚪ Upcoming  | —                                                                                          |
-| Calculator                                                   | ⚪ Upcoming  | —                                                                                          |
+| Project                                                      | Status       | Live Demo                                                                                   |
+| ------------------------------------------------------------ | ------------ | ------------------------------------------------------------------------------------------- |
+| [Recipes Website](./01-foundations/recipes/)                 | 🟢 Completed | [Explore Recipes](https://upekar.github.io/the-odin-project/01-foundations/recipes/)        |
+| [Landing Page — OpenPath](./01-foundations/landing-page/)    | 🟢 Completed | [Explore OpenPath](https://upekar.github.io/the-odin-project/01-foundations/landing-page/)  |
+| [Rock Paper Scissors](./01-foundations/rock-paper-scissors/) | 🟢 Completed | [Play Game](https://upekar.github.io/the-odin-project/01-foundations/rock-paper-scissors/)  |
+| [Etch-a-Sketch — PixelPad](./01-foundations/etch-a-sketch/)  | 🟢 Completed | [Explore PixelPad](https://upekar.github.io/the-odin-project/01-foundations/etch-a-sketch/) |
+| Calculator                                                   | ⚪ Upcoming  | —                                                                                           |
 
 ### Intermediate HTML and CSS
 

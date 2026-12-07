@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F1F5F9;
+    color: #1F2937;
+    text-align: center;
+}
+
+header {
+    padding: 30px 20px 15px;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+header p {
+    color: #64748B;
+    margin-top: 10px;
+}
+
+main {
+    padding: 20px;
+}
+
+/* Buttons */
+
+.controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #1F2937;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3882F6;
+}
+
+button.active {
+    background-color: #3882F6;
+}
+
+#grid-size {
+    color: #64748B;
+    font-size: 14px;
+}
+
+/* Sketchpad */
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 600px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    margin: 20px auto;
+    background-color: white;
+    outline: 2px solid #1F2937;
+    box-shadow: 0 5px 15px #00000015;
+}
+
+.square {
+    background-color: white;
+    border: 1px solid #E5E7EB;
+    cursor: crosshair;
+}
+
+.hint {
+    color: #64748B;
+    font-size: 14px;
+}
+
+footer {
+    padding: 25px 20px;
+    font-size: 14px;
+    color: #64748B;
+}
