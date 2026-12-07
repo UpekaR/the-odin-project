@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>WildNorth | Sign Up</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<aside class="sidebar">
+			<div class="brand">
+				<h1>WILDNORTH</h1>
+				<p>Adventure awaits.</p>
+			</div>
+		</aside>
+
+		<main class="main-content">
+			<section class="intro">
+				<h2>The wilderness is calling.</h2>
+
+				<p>
+					Escape the ordinary. Discover hidden trails, breathtaking landscapes
+					and unforgettable adventures.
+				</p>
+
+				<p>Sign up and begin your journey.</p>
+			</section>
+
+			<form action="#" method="post">
+				<section class="form-section">
+					<h2>Let's get started!</h2>
+
+					<div class="form-grid">
+						<div class="form-group">
+							<label for="first-name">First Name</label>
+							<input
+								type="text"
+								id="first-name"
+								name="first-name"
+								autocomplete="given-name"
+								required
+							/>
+						</div>
+
+						<div class="form-group">
+							<label for="last-name">Last Name</label>
+							<input
+								type="text"
+								id="last-name"
+								name="last-name"
+								autocomplete="family-name"
+								required
+							/>
+						</div>
+
+						<div class="form-group">
+							<label for="email">Email</label>
+							<input
+								type="email"
+								id="email"
+								name="email"
+								autocomplete="email"
+								required
+							/>
+						</div>
+
+						<div class="form-group">
+							<label for="phone">Phone Number</label>
+							<input type="tel" id="phone" name="phone" autocomplete="tel" />
+						</div>
+
+						<div class="form-group">
+							<label for="password">Password</label>
+							<input
+								type="password"
+								id="password"
+								name="password"
+								minlength="8"
+								autocomplete="new-password"
+								required
+							/>
+						</div>
+
+						<div class="form-group">
+							<label for="confirm-password"> Confirm Password </label>
+							<input
+								type="password"
+								id="confirm-password"
+								name="confirm-password"
+								minlength="8"
+								autocomplete="new-password"
+								required
+							/>
+						</div>
+					</div>
+				</section>
+
+				<section class="form-actions">
+					<button type="submit">Create Account</button>
+
+					<p>
+						Already have an account?
+						<a href="#">Log in</a>
+					</p>
+				</section>
+			</form>
+		</main>
+	</body>
+</html>
