@@ -1,0 +1,299 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;0,900;1,300&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    color: #1F2937;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+p,
+blockquote {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Header */
+
+header {
+    background-color: #1F2937;
+    color: #F9FAF8;
+}
+
+nav {
+    max-width: 1050px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #F9FAF8;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li a {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+nav li a:hover {
+    color: #3882F6;
+}
+
+/* Hero */
+
+.hero {
+    max-width: 1050px;
+    margin: auto;
+    padding: 100px 20px 120px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #E5E7EB;
+    line-height: 1.5;
+    margin: 15px 0 25px;
+}
+
+.hero-image {
+    width: 48%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 8px;
+}
+
+.button:hover {
+    background-color: #2563EB;
+}
+
+/* Resources */
+
+.info {
+    text-align: center;
+    padding: 50px 20px 100px;
+}
+
+.info h2 {
+    font-size: 36px;
+    font-weight: 900;
+    margin-bottom: 45px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.card {
+    width: 200px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border: 3px solid #3882F6;
+    border-radius: 12px;
+}
+
+.card h3 {
+    font-size: 18px;
+    color: #1F2937;
+    margin: 12px 0 8px;
+}
+
+.card a:hover h3 {
+    color: #3882F6;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4B5563;
+}
+
+/* Quote */
+
+.quote {
+    background-color: #E5E7EB;
+    padding: 100px 25px;
+}
+
+.quote-text {
+    max-width: 800px;
+    margin: auto;
+}
+
+blockquote {
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+.quote p {
+    text-align: right;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Call to action */
+
+.signup {
+    padding: 100px 20px;
+}
+
+.signup-box {
+    max-width: 1010px;
+    margin: auto;
+    padding: 45px 60px;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.signup-box h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.signup-box p {
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+.signup-box .button {
+    border: 2px solid white;
+    white-space: nowrap;
+}
+
+/* Footer */
+
+footer {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav li a {
+        font-size: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 240px;
+    }
+
+    .info {
+        padding: 50px 20px;
+    }
+
+    .info h2 {
+        font-size: 28px;
+    }
+
+    .quote {
+        padding: 60px 25px;
+    }
+
+    blockquote {
+        font-size: 26px;
+    }
+
+    .quote p {
+        font-size: 16px;
+    }
+
+    .signup {
+        padding: 50px 20px;
+    }
+
+    .signup-box {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+}
