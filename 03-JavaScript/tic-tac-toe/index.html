@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>XOXO | Tic Tac Toe</title>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+		<link
+			href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="style.css" />
+
+		<script
+			src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"
+			defer
+		></script>
+		<script src="script.js" defer></script>
+	</head>
+
+	<body>
+		<header class="header">
+			<div class="brand">
+				<h1>XOXO<span>♡</span></h1>
+				<p>Little squares. Big rivalries.</p>
+			</div>
+
+			<div class="header-actions">
+				<button id="sound-toggle" class="icon-button" aria-label="Toggle sound">
+					<i data-lucide="volume-x"></i>
+				</button>
+
+				<button id="theme-toggle" class="icon-button" aria-label="Change theme">
+					<i data-lucide="moon"></i>
+				</button>
+			</div>
+		</header>
+
+		<main class="container">
+			<section class="welcome">
+				<p class="eyebrow">THE CLASSIC, WITH A LITTLE LOVE</p>
+
+				<h2>Ready, set, play!</h2>
+
+				<p>
+					Challenge a friend, outsmart the computer, or simply take a little
+					break.
+				</p>
+			</section>
+
+			<div class="game-layout">
+				<!-- Game settings -->
+
+				<aside class="settings panel">
+					<h2>Game Settings</h2>
+
+					<p class="description">Your game, your rules.</p>
+
+					<form id="settings-form">
+						<div class="form-group">
+							<label for="game-mode">Game Mode</label>
+
+							<select id="game-mode">
+								<option value="two-player">Play with a Friend</option>
+								<option value="computer">Play against Computer</option>
+							</select>
+						</div>
+
+						<div class="form-group">
+							<label for="player-one">
+								Player One
+								<span class="marker-x">X</span>
+							</label>
+
+							<input
+								type="text"
+								id="player-one"
+								placeholder="Player 1"
+								maxlength="25"
+							/>
+						</div>
+
+						<div class="form-group" id="player-two-group">
+							<label for="player-two">
+								Player Two
+								<span class="marker-o">O</span>
+							</label>
+
+							<input
+								type="text"
+								id="player-two"
+								placeholder="Player 2"
+								maxlength="25"
+							/>
+						</div>
+
+						<div class="form-group" id="difficulty-group" hidden>
+							<label for="difficulty">Difficulty</label>
+
+							<select id="difficulty">
+								<option value="easy">Easy — Just for fun</option>
+								<option value="medium">Medium — A little tricky</option>
+								<option value="hard">Hard — Good luck!</option>
+							</select>
+						</div>
+
+						<button type="submit" class="primary-button">
+							<i data-lucide="play"></i>
+							Start New Game
+						</button>
+					</form>
+
+					<div class="game-tip">
+						<i data-lucide="lightbulb"></i>
+
+						<div>
+							<h3>A little tip</h3>
+
+							<p>The centre and corners are usually the strongest positions.</p>
+						</div>
+					</div>
+				</aside>
+
+				<!-- Main game area -->
+
+				<section class="game-area panel">
+					<div class="scoreboard">
+						<div class="score-card score-x">
+							<span class="score-marker">X</span>
+
+							<p id="score-name-x">Player 1</p>
+
+							<strong id="score-x">0</strong>
+						</div>
+
+						<div class="score-card score-draw">
+							<i data-lucide="handshake"></i>
+
+							<p>Draws</p>
+
+							<strong id="score-draw">0</strong>
+						</div>
+
+						<div class="score-card score-o">
+							<span class="score-marker">O</span>
+
+							<p id="score-name-o">Player 2</p>
+
+							<strong id="score-o">0</strong>
+						</div>
+					</div>
+
+					<div class="game-status" aria-live="polite">
+						<span id="turn-indicator" class="turn-indicator marker-x"> X </span>
+
+						<h2 id="status-message">Player 1's turn</h2>
+
+						<p id="status-description">
+							Pick an empty square to make your move.
+						</p>
+					</div>
+
+					<div id="gameboard" class="gameboard" aria-label="Tic Tac Toe board">
+						<button
+							class="cell"
+							data-index="0"
+							aria-label="Row 1, column 1"
+						></button>
+						<button
+							class="cell"
+							data-index="1"
+							aria-label="Row 1, column 2"
+						></button>
+						<button
+							class="cell"
+							data-index="2"
+							aria-label="Row 1, column 3"
+						></button>
+
+						<button
+							class="cell"
+							data-index="3"
+							aria-label="Row 2, column 1"
+						></button>
+						<button
+							class="cell"
+							data-index="4"
+							aria-label="Row 2, column 2"
+						></button>
+						<button
+							class="cell"
+							data-index="5"
+							aria-label="Row 2, column 3"
+						></button>
+
+						<button
+							class="cell"
+							data-index="6"
+							aria-label="Row 3, column 1"
+						></button>
+						<button
+							class="cell"
+							data-index="7"
+							aria-label="Row 3, column 2"
+						></button>
+						<button
+							class="cell"
+							data-index="8"
+							aria-label="Row 3, column 3"
+						></button>
+					</div>
+
+					<div class="game-actions">
+						<button id="restart-round" class="secondary-button">
+							<i data-lucide="rotate-ccw"></i>
+							Restart
+						</button>
+
+						<button id="next-round" class="primary-button">
+							<i data-lucide="arrow-right"></i>
+							Next Round
+						</button>
+					</div>
+
+					<p class="round-label">Round <span id="round-number">1</span></p>
+				</section>
+
+				<!-- Match history -->
+
+				<aside class="history panel">
+					<div class="section-heading">
+						<h2>Match History</h2>
+
+						<button
+							id="reset-scores"
+							class="icon-button"
+							title="Reset scores and history"
+							aria-label="Reset scores and history"
+						>
+							<i data-lucide="trash-2"></i>
+						</button>
+					</div>
+
+					<p class="description">Every little victory counts.</p>
+
+					<div id="history-list"></div>
+				</aside>
+			</div>
+
+			<section class="bottom-message">
+				<i data-lucide="heart"></i>
+
+				<h2>It's not always about winning.</h2>
+
+				<p>Sometimes, it's just about having a little fun.</p>
+			</section>
+		</main>
+
+		<footer>
+			<p>Made with curiosity, code and a little love. ♡</p>
+
+			<p>XOXO | Upeka Rathnayaka | The Odin Project</p>
+		</footer>
+	</body>
+</html>
