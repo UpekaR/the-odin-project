@@ -1,0 +1,11 @@
+{
+    "name": "hash-map",
+    "version": "1.0.0",
+    "description": "HashMap and HashSet implementations in JavaScript",
+    "type": "module",
+    "scripts": {
+        "start": "node main.js",
+        "test": "node test.js"
+    },
+    "author": "Upeka Rathnayaka"
+}

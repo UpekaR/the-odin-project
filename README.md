@@ -2,7 +2,7 @@
 
 ![Progress](https://img.shields.io/badge/Status-In%20Progress-blue?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Projects](https://img.shields.io/badge/Projects-15%20Completed-success?style=flat-square)
+![Projects](https://img.shields.io/badge/Projects-16%20Completed-success?style=flat-square)
 
 ## Overview
 
@@ -56,7 +56,7 @@ software engineering and problem-solving.
 | [Weather App — Atmos.](./03-JavaScript/weather-app/)                 | 🟢 Completed | [Explore Atmos.](https://upekar.github.io/the-odin-project/03-JavaScript/weather-app/dist/)             |
 | [Recursion](./03-JavaScript/recursion/)                              | 🟢 Completed | Fibonacci & Merge Sort                                                                                  |
 | [Linked Lists](./03-JavaScript/linked-lists/)                        | 🟢 Completed | 34/34 tests passed · Extra credit completed                                                             |
-| HashMap                                                              | ⚪ Upcoming  | —                                                                                                       |
+| [HashMap](./03-JavaScript/hash-map/)                                 | 🟢 Completed | 48 test cases · HashSet extra credit                                                                    |
 | Binary Search Trees                                                  | ⚪ Upcoming  | —                                                                                                       |
 | Knights Travails                                                     | ⚪ Upcoming  | —                                                                                                       |
 | [Testing Practice](./03-JavaScript/testing-practice/)                | 🟢 Completed | 36/36 tests passed · 100% coverage                                                                      |
@@ -67,8 +67,8 @@ software engineering and problem-solving.
 ```mermaid
 pie showData
     title JavaScript Projects
-    "Completed" : 8
-    "Upcoming" : 4
+    "Completed" : 9
+    "Upcoming" : 3
 ```
 
 ## Technologies & Tools
@@ -97,6 +97,12 @@ pie showData
 - Linked Lists
 - Node References
 - Data Structure Traversal
+- Hash Maps & Hash Sets
+- Hashing Algorithms
+- Collision Handling
+- Separate Chaining
+- Dynamic Resizing
+- Rehashing
 
 ### APIs & Browser Technologies
 
@@ -142,6 +148,7 @@ pie showData
 | Algorithm Design            | Solving problems efficiently                 |
 | Data Structures             | Organizing and managing data                 |
 | Error Handling              | Managing invalid inputs and edge cases       |
+| Performance Optimization    | Efficient storage and retrieval              |
 | Version Control             | Tracking development with Git                |
 | Documentation               | Documenting projects and learning outcomes   |
 | Deployment                  | Publishing applications through GitHub Pages |
@@ -155,7 +162,9 @@ pie showData
 - [x] Write automated unit tests
 - [x] Understand recursion and sorting algorithms
 - [x] Implement singly linked lists
-- [ ] Implement hash maps and binary search trees
+- [x] Implement hash maps and hash sets
+- [x] Understand hashing and collision handling
+- [ ] Implement binary search trees
 - [ ] Understand graph traversal
 - [ ] Build applications using React
 - [ ] Develop back-end applications
