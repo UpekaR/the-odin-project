@@ -1,10 +1,5 @@
 # The Odin Project | Full Stack JavaScript
 
-![Progress](https://img.shields.io/badge/Status-In%20Progress-blue?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Projects](https://img.shields.io/badge/Projects-19%20Completed-success?style=flat-square)
-![JavaScript Course](https://img.shields.io/badge/JavaScript-Completed-success?style=flat-square)
-
 > One project at a time. One step closer. 🚀
 
 ## Overview
@@ -18,65 +13,65 @@ software engineering and problem-solving.
 
 ## Curriculum & Progress
 
-| Course                    | Status         |
-| ------------------------- | -------------- |
-| Foundations               | 🟢 Completed   |
-| Intermediate HTML and CSS | 🟢 Completed   |
-| JavaScript                | 🟢 Completed   |
-| Advanced HTML and CSS     | 🟡 In Progress |
-| React                     | ⚪ Upcoming    |
-| Databases                 | ⚪ Upcoming    |
-| Node.js                   | ⚪ Upcoming    |
-| Getting Hired             | ⚪ Upcoming    |
+| Course                    | Status                   |
+| ------------------------- | ------------------------ |
+| Foundations               | 🟢&nbsp;Completed        |
+| Intermediate HTML and CSS | 🟢&nbsp;Completed        |
+| JavaScript                | 🟢&nbsp;Completed        |
+| Advanced HTML and CSS     | 🟡&nbsp;In&nbsp;Progress |
+| React                     | ⚪&nbsp;Upcoming         |
+| Databases                 | ⚪&nbsp;Upcoming         |
+| Node.js                   | ⚪&nbsp;Upcoming         |
+| Getting Hired             | ⚪&nbsp;Upcoming         |
 
 ## Projects
 
 ### Foundations
 
-| Project                                                      | Status       | Live Demo                                                                                   |
-| ------------------------------------------------------------ | ------------ | ------------------------------------------------------------------------------------------- |
-| [Recipes Website](./01-foundations/recipes/)                 | 🟢 Completed | [Explore Recipes](https://upekar.github.io/the-odin-project/01-foundations/recipes/)        |
-| [Landing Page — OpenPath](./01-foundations/landing-page/)    | 🟢 Completed | [Explore OpenPath](https://upekar.github.io/the-odin-project/01-foundations/landing-page/)  |
-| [Rock Paper Scissors](./01-foundations/rock-paper-scissors/) | 🟢 Completed | [Play Game](https://upekar.github.io/the-odin-project/01-foundations/rock-paper-scissors/)  |
-| [Etch-a-Sketch — PixelPad](./01-foundations/etch-a-sketch/)  | 🟢 Completed | [Explore PixelPad](https://upekar.github.io/the-odin-project/01-foundations/etch-a-sketch/) |
-| [Calculator — Upeka's Calc](./01-foundations/calculator/)    | 🟢 Completed | [Try Calculator](https://upekar.github.io/the-odin-project/01-foundations/calculator/)      |
+| Project                                                      | Status            | Live Demo                                                                                   |
+| ------------------------------------------------------------ | ----------------- | ------------------------------------------------------------------------------------------- |
+| [Recipes Website](./01-foundations/recipes/)                 | 🟢&nbsp;Completed | [Explore Recipes](https://upekar.github.io/the-odin-project/01-foundations/recipes/)        |
+| [Landing Page — OpenPath](./01-foundations/landing-page/)    | 🟢&nbsp;Completed | [Explore OpenPath](https://upekar.github.io/the-odin-project/01-foundations/landing-page/)  |
+| [Rock Paper Scissors](./01-foundations/rock-paper-scissors/) | 🟢&nbsp;Completed | [Play Game](https://upekar.github.io/the-odin-project/01-foundations/rock-paper-scissors/)  |
+| [Etch-a-Sketch — PixelPad](./01-foundations/etch-a-sketch/)  | 🟢&nbsp;Completed | [Explore PixelPad](https://upekar.github.io/the-odin-project/01-foundations/etch-a-sketch/) |
+| [Calculator — Upeka's Calc](./01-foundations/calculator/)    | 🟢&nbsp;Completed | [Try Calculator](https://upekar.github.io/the-odin-project/01-foundations/calculator/)      |
 
 ### Intermediate HTML and CSS
 
-| Project                                                                  | Status       | Live Demo                                                                                                 |
-| ------------------------------------------------------------------------ | ------------ | --------------------------------------------------------------------------------------------------------- |
-| [Sign-up Form — Ceylon Trails](./02-intermediate-html-css/sign-up-form/) | 🟢 Completed | [Explore Ceylon Trails](https://upekar.github.io/the-odin-project/02-intermediate-html-css/sign-up-form/) |
-| [Admin Dashboard — LifeOS](./02-intermediate-html-css/admin-dashboard/)  | 🟢 Completed | [Explore LifeOS](https://upekar.github.io/the-odin-project/02-intermediate-html-css/admin-dashboard/)     |
+| Project                                                                  | Status            | Live Demo                                                                                                 |
+| ------------------------------------------------------------------------ | ----------------- | --------------------------------------------------------------------------------------------------------- |
+| [Sign-up Form — Ceylon Trails](./02-intermediate-html-css/sign-up-form/) | 🟢&nbsp;Completed | [Explore Ceylon Trails](https://upekar.github.io/the-odin-project/02-intermediate-html-css/sign-up-form/) |
+| [Admin Dashboard — LifeOS](./02-intermediate-html-css/admin-dashboard/)  | 🟢&nbsp;Completed | [Explore LifeOS](https://upekar.github.io/the-odin-project/02-intermediate-html-css/admin-dashboard/)     |
 
 ### JavaScript
 
-| Project                                                                | Status       | Live Demo / Results                                                                                                                          |
-| ---------------------------------------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Library — Upeka's Reading Room](./03-JavaScript/library/)             | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-JavaScript/library/)                                                     |
-| [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)                     | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-JavaScript/tic-tac-toe/)                                                            |
-| [Restaurant Page — Ceylon & Spice](./03-JavaScript/restaurant-page/)   | 🟢 Completed | [Explore Ceylon & Spice](https://upekar.github.io/the-odin-project/03-JavaScript/restaurant-page/dist/)                                      |
-| [Todo List — Midnight Focus](./03-JavaScript/todo-list/)               | 🟢 Completed | [Explore Midnight Focus](https://upekar.github.io/the-odin-project/03-JavaScript/todo-list/dist/)                                            |
-| [Weather App — Atmos.](./03-JavaScript/weather-app/)                   | 🟢 Completed | [Explore Atmos.](https://upekar.github.io/the-odin-project/03-JavaScript/weather-app/dist/)                                                  |
-| [Recursion](./03-JavaScript/recursion/)                                | 🟢 Completed | Fibonacci & Merge Sort                                                                                                                       |
-| [Linked Lists](./03-JavaScript/linked-lists/)                          | 🟢 Completed | 34/34 tests passed · Extra credit completed                                                                                                  |
-| [HashMap](./03-JavaScript/hash-map/)                                   | 🟢 Completed | 48 test cases · HashSet extra credit                                                                                                         |
-| [Binary Search Trees — TreeLab.](./03-JavaScript/binary-search-trees/) | 🟢 Completed | [Explore TreeLab.](https://upekar.github.io/the-odin-project/03-JavaScript/binary-search-trees/) · 40/40 tests passed                        |
-| [Knights Travails — KnightQuest.](./03-JavaScript/knight-travails/)    | 🟢 Completed | [Explore KnightQuest.](https://upekar.github.io/the-odin-project/03-JavaScript/knight-travails/) · 28 test cases                             |
-| [Testing Practice](./03-JavaScript/testing-practice/)                  | 🟢 Completed | 36/36 tests passed · 100% coverage                                                                                                           |
-| [Battleship — FleetCommand.](./03-JavaScript/battleship/)              | 🟢 Completed | [Play FleetCommand.](https://upekar.github.io/the-odin-project/03-JavaScript/battleship/) · 128/128 tests passed · All extra credit features |
+| Project                                                                | Status            | Live Demo                                                                                               |
+| ---------------------------------------------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------- |
+| [Library — Upeka's Reading Room](./03-JavaScript/library/)             | 🟢&nbsp;Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-JavaScript/library/)                |
+| [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)                     | 🟢&nbsp;Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-JavaScript/tic-tac-toe/)                       |
+| [Restaurant Page — Ceylon & Spice](./03-JavaScript/restaurant-page/)   | 🟢&nbsp;Completed | [Explore Ceylon & Spice](https://upekar.github.io/the-odin-project/03-JavaScript/restaurant-page/dist/) |
+| [Todo List — Midnight Focus](./03-JavaScript/todo-list/)               | 🟢&nbsp;Completed | [Explore Midnight Focus](https://upekar.github.io/the-odin-project/03-JavaScript/todo-list/dist/)       |
+| [Weather App — Atmos.](./03-JavaScript/weather-app/)                   | 🟢&nbsp;Completed | [Explore Atmos.](https://upekar.github.io/the-odin-project/03-JavaScript/weather-app/dist/)             |
+| [Recursion](./03-JavaScript/recursion/)                                | 🟢&nbsp;Completed | —                                                                                                       |
+| [Linked Lists](./03-JavaScript/linked-lists/)                          | 🟢&nbsp;Completed | —                                                                                                       |
+| [HashMap](./03-JavaScript/hash-map/)                                   | 🟢&nbsp;Completed | —                                                                                                       |
+| [Binary Search Trees — TreeLab.](./03-JavaScript/binary-search-trees/) | 🟢&nbsp;Completed | [Explore TreeLab.](https://upekar.github.io/the-odin-project/03-JavaScript/binary-search-trees/)        |
+| [Knights Travails — KnightQuest.](./03-JavaScript/knight-travails/)    | 🟢&nbsp;Completed | [Explore KnightQuest.](https://upekar.github.io/the-odin-project/03-JavaScript/knight-travails/)        |
+| [Testing Practice](./03-JavaScript/testing-practice/)                  | 🟢&nbsp;Completed | —                                                                                                       |
+| [Battleship — FleetCommand.](./03-JavaScript/battleship/)              | 🟢&nbsp;Completed | [Play FleetCommand.](https://upekar.github.io/the-odin-project/03-JavaScript/battleship/)               |
 
 ### Advanced HTML and CSS
 
-| Project                                                          | Status         | Live Demo                                                      |
-| ---------------------------------------------------------------- | -------------- | -------------------------------------------------------------- |
-| [Homepage — Upeka's Portfolio](./04-advanced-HTML-CSS/homepage/) | 🟡 In Progress | [Explore Portfolio](https://upekar.github.io/upeka-portfolio/) |
-
-The Homepage project is developed and maintained in my
-dedicated personal portfolio repository.
+| Project                                                          | Status                   | Live Demo                                                      |
+| ---------------------------------------------------------------- | ------------------------ | -------------------------------------------------------------- |
+| [Homepage — Upeka's Portfolio](./04-advanced-HTML-CSS/homepage/) | 🟡&nbsp;In&nbsp;Progress | [Explore Portfolio](https://upekar.github.io/upeka-portfolio/) |
 
 Rather than creating another standalone practice website,
-I decided to use this assignment to improve my actual
-professional and academic portfolio.
+I decided to use the Homepage assignment to improve my
+existing professional and academic portfolio.
+
+The project is developed and maintained in a dedicated
+repository.
 
 [View Portfolio Repository](https://github.com/UpekaR/upeka-portfolio)
 
