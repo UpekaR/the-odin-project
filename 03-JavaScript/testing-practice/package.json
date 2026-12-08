@@ -1,0 +1,21 @@
+{
+  "name": "testing-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2"
+  }
+}

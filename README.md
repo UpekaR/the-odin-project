@@ -52,7 +52,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 | HashMap                                                              | ⚪ Upcoming  | —                                                                                                       |
 | Binary Search Trees                                                  | ⚪ Upcoming  | —                                                                                                       |
 | Knights Travails                                                     | ⚪ Upcoming  | —                                                                                                       |
-| Testing Practice                                                     | ⚪ Upcoming  | —                                                                                                       |
+| [Testing Practice](./03-JavaScript/testing-practice/) | 🟢 Completed | 36/36 tests passed · 100% coverage |                                                                                                |
 | Battleship                                                           | ⚪ Upcoming  | —                                                                                                       |
 
 ## Technologies & Tools
