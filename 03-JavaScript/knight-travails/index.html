@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<meta
+			name="description"
+			content="An interactive knight shortest-path visualizer powered by Breadth-First Search."
+		/>
+
+		<title>KnightQuest. | Every move matters.</title>
+
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<header class="header">
+			<div class="brand-container">
+				<div class="brand-icon">♞</div>
+
+				<div>
+					<div class="brand">KnightQuest<span>.</span></div>
+					<p>Every move matters.</p>
+				</div>
+			</div>
+
+			<div class="header-tag">ALGORITHM PLAYGROUND / 02</div>
+		</header>
+
+		<main class="container">
+			<section class="intro">
+				<span class="eyebrow"> THE ODIN PROJECT · GRAPH THEORY </span>
+
+				<h1>Think ahead.<br />Move <em>smarter.</em></h1>
+
+				<p>64 squares. Countless possible routes. Discover the shortest one.</p>
+			</section>
+
+			<section class="stats">
+				<article class="stat-card">
+					<span>Minimum moves</span>
+					<strong id="move-count">—</strong>
+					<small>Shortest possible route</small>
+				</article>
+
+				<article class="stat-card">
+					<span>Discovered squares</span>
+					<strong id="visited-count">—</strong>
+					<small>Unique positions found</small>
+				</article>
+
+				<article class="stat-card">
+					<span>Explored squares</span>
+					<strong id="explored-count">—</strong>
+					<small>Positions processed by BFS</small>
+				</article>
+
+				<article class="stat-card">
+					<span>Execution time</span>
+					<strong id="execution-time">—</strong>
+					<small>Algorithm performance</small>
+				</article>
+			</section>
+
+			<div class="workspace">
+				<section class="panel board-panel">
+					<div class="panel-header">
+						<div>
+							<h2>The battlefield</h2>
+							<p>Select your squares and discover the route.</p>
+						</div>
+
+						<span class="live-label">● INTERACTIVE</span>
+					</div>
+
+					<div class="selection-buttons">
+						<button id="select-start" class="active">
+							Set starting square
+						</button>
+
+						<button id="select-end">Set destination</button>
+					</div>
+
+					<div class="board-wrapper">
+						<div class="y-labels">
+							<span>7</span>
+							<span>6</span>
+							<span>5</span>
+							<span>4</span>
+							<span>3</span>
+							<span>2</span>
+							<span>1</span>
+							<span>0</span>
+						</div>
+
+						<div class="board-area">
+							<div class="board-container">
+								<div id="chessboard"></div>
+
+								<svg
+									id="path-overlay"
+									viewBox="0 0 800 800"
+									aria-hidden="true"
+								></svg>
+							</div>
+
+							<div class="x-labels">
+								<span>0</span>
+								<span>1</span>
+								<span>2</span>
+								<span>3</span>
+								<span>4</span>
+								<span>5</span>
+								<span>6</span>
+								<span>7</span>
+							</div>
+						</div>
+					</div>
+
+					<div class="legend">
+						<span><i class="gold-dot"></i> Knight</span>
+						<span><i class="green-dot"></i> Destination</span>
+						<span><i class="blue-dot"></i> Explored</span>
+						<span><i class="path-dot"></i> Path</span>
+						<span><i class="legal-dot"></i> Legal move</span>
+					</div>
+
+					<div id="status-message" role="status">Select a starting square.</div>
+
+					<div class="playback">
+						<button id="previous-btn" aria-label="Previous move">
+							◀ Previous
+						</button>
+
+						<button id="play-btn" class="primary">▶ Play</button>
+
+						<button id="next-btn" aria-label="Next move">Next ▶</button>
+
+						<button id="restart-btn">↻</button>
+					</div>
+
+					<div class="progress-info">
+						<span>Path progress</span>
+						<span id="progress-label">0 / 0</span>
+					</div>
+
+					<div class="progress-track">
+						<div id="progress-bar"></div>
+					</div>
+
+					<div class="speed-control">
+						<label for="speed-input">Animation speed</label>
+
+						<input
+							type="range"
+							id="speed-input"
+							min="100"
+							max="1000"
+							value="600"
+						/>
+					</div>
+				</section>
+
+				<aside class="sidebar">
+					<section class="panel">
+						<h2>Mission control</h2>
+
+						<div class="coordinate-grid">
+							<div class="coordinate-card">
+								<span>Starting square</span>
+								<strong id="start-position">[0,0]</strong>
+							</div>
+
+							<div class="coordinate-card">
+								<span>Destination</span>
+								<strong id="end-position">[7,7]</strong>
+							</div>
+						</div>
+
+						<div class="stack">
+							<button id="find-btn" class="primary">Find shortest path</button>
+
+							<button id="explore-btn">Visualize BFS exploration</button>
+
+							<button id="legal-btn">Show legal moves</button>
+
+							<button id="random-btn">Random positions</button>
+
+							<button id="reset-btn">Reset board</button>
+						</div>
+					</section>
+
+					<section class="panel">
+						<div class="panel-header">
+							<h2>Shortest route</h2>
+							<span id="route-badge" class="small-tag"> BFS </span>
+						</div>
+
+						<div id="path-result"></div>
+					</section>
+
+					<section class="panel challenge-panel">
+						<span class="eyebrow">TEST YOUR INTUITION</span>
+
+						<h2>Knight's challenge</h2>
+
+						<p>
+							Can you predict the minimum number of moves before the algorithm
+							does?
+						</p>
+
+						<button id="challenge-btn" class="primary">New challenge</button>
+
+						<div id="challenge-area" hidden>
+							<p id="challenge-question"></p>
+
+							<div class="guess-row">
+								<input
+									type="number"
+									id="guess-input"
+									min="0"
+									max="6"
+									step="1"
+									placeholder="0–6"
+								/>
+
+								<button id="guess-btn">Submit</button>
+							</div>
+
+							<p id="challenge-feedback" role="status"></p>
+						</div>
+
+						<div class="challenge-stats">
+							<div>
+								<span>Correct</span>
+								<strong id="correct-count">0</strong>
+							</div>
+
+							<div>
+								<span>Attempts</span>
+								<strong id="attempt-count">0</strong>
+							</div>
+
+							<div>
+								<span>Accuracy</span>
+								<strong id="accuracy">—</strong>
+							</div>
+						</div>
+					</section>
+				</aside>
+			</div>
+
+			<section class="lower-grid">
+				<article class="panel">
+					<div class="panel-header">
+						<h2>Search history</h2>
+
+						<button id="clear-history-btn">Clear</button>
+					</div>
+
+					<div id="history"></div>
+				</article>
+
+				<article class="panel">
+					<span class="eyebrow">BEHIND THE ALGORITHM</span>
+
+					<h2>How does it work?</h2>
+
+					<div class="algorithm-step">
+						<span>01</span>
+						<div>
+							<h3>Start with a queue</h3>
+							<p>Store the starting square and begin exploring.</p>
+						</div>
+					</div>
+
+					<div class="algorithm-step">
+						<span>02</span>
+						<div>
+							<h3>Explore legal moves</h3>
+							<p>Generate valid knight movements without leaving the board.</p>
+						</div>
+					</div>
+
+					<div class="algorithm-step">
+						<span>03</span>
+						<div>
+							<h3>Avoid revisiting</h3>
+							<p>A Set remembers previously discovered squares.</p>
+						</div>
+					</div>
+
+					<div class="algorithm-step">
+						<span>04</span>
+						<div>
+							<h3>Find the shortest route</h3>
+							<p>
+								BFS explores level by level, guaranteeing a minimum-move path.
+							</p>
+						</div>
+					</div>
+				</article>
+			</section>
+
+			<section class="panel facts-panel">
+				<h2>The mathematics behind the knight</h2>
+
+				<div class="facts-grid">
+					<div>
+						<strong>64</strong>
+						<span>Graph vertices</span>
+					</div>
+
+					<div>
+						<strong>168</strong>
+						<span>Undirected edges</span>
+					</div>
+
+					<div>
+						<strong>4,096</strong>
+						<span>Ordered start/end pairs</span>
+					</div>
+
+					<div>
+						<strong>6</strong>
+						<span>Maximum shortest distance</span>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<div class="footer-brand">♞ KnightQuest.</div>
+
+			<p>Designed & developed by Upeka Rathnayaka</p>
+
+			<a
+				href="https://github.com/UpekaR/the-odin-project"
+				target="_blank"
+				rel="noopener noreferrer"
+			>
+				GitHub
+			</a>
+
+			<span>·</span>
+
+			<a
+				href="https://www.theodinproject.com/lessons/javascript-knights-travails"
+				target="_blank"
+				rel="noopener noreferrer"
+			>
+				The Odin Project
+			</a>
+
+			<p class="footer-note">Think ahead. Move smarter.</p>
+		</footer>
+
+		<script type="module" src="script.js"></script>
+	</body>
+</html>

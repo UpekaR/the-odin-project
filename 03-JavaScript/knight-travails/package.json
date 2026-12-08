@@ -1,0 +1,11 @@
+{
+    "name": "knight-travails",
+    "version": "1.0.0",
+    "description": "Finding the shortest knight path using breadth-first search",
+    "type": "module",
+    "scripts": {
+        "start": "node main.js",
+        "test": "node test.js"
+    },
+    "author": "Upeka Rathnayaka"
+}

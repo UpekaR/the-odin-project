@@ -2,7 +2,7 @@
 
 ![Progress](https://img.shields.io/badge/Status-In%20Progress-blue?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Projects](https://img.shields.io/badge/Projects-17%20Completed-success?style=flat-square)
+![Projects](https://img.shields.io/badge/Projects-18%20Completed-success?style=flat-square)
 
 ## Overview
 
@@ -47,28 +47,28 @@ software engineering and problem-solving.
 
 ### JavaScript
 
-| Project                                                                | Status       | Live Demo / Results                                                                                                   |
-| ---------------------------------------------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------- |
-| [Library — Upeka's Reading Room](./03-JavaScript/library/)             | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-JavaScript/library/)                              |
-| [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)                     | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-JavaScript/tic-tac-toe/)                                     |
-| [Restaurant Page — Ceylon & Spice](./03-JavaScript/restaurant-page/)   | 🟢 Completed | [Explore Ceylon & Spice](https://upekar.github.io/the-odin-project/03-JavaScript/restaurant-page/dist/)               |
-| [Todo List — Midnight Focus](./03-JavaScript/todo-list/)               | 🟢 Completed | [Explore Midnight Focus](https://upekar.github.io/the-odin-project/03-JavaScript/todo-list/dist/)                     |
-| [Weather App — Atmos.](./03-JavaScript/weather-app/)                   | 🟢 Completed | [Explore Atmos.](https://upekar.github.io/the-odin-project/03-JavaScript/weather-app/dist/)                           |
-| [Recursion](./03-JavaScript/recursion/)                                | 🟢 Completed | Fibonacci & Merge Sort                                                                                                |
-| [Linked Lists](./03-JavaScript/linked-lists/)                          | 🟢 Completed | 34/34 tests passed · Extra credit completed                                                                           |
-| [HashMap](./03-JavaScript/hash-map/)                                   | 🟢 Completed | 48 test cases · HashSet extra credit                                                                                  |
-| [Binary Search Trees — TreeLab.](./03-JavaScript/binary-search-trees/) | 🟢 Completed | [Explore TreeLab.](https://upekar.github.io/the-odin-project/03-JavaScript/binary-search-trees/) · 40/40 tests passed |
-| Knights Travails                                                       | ⚪ Upcoming  | —                                                                                                                     |
-| [Testing Practice](./03-JavaScript/testing-practice/)                  | 🟢 Completed | 36/36 tests passed · 100% coverage                                                                                    |
-| Battleship                                                             | ⚪ Upcoming  | —                                                                                                                     |
+| Project                                                                | Status       | Live Demo / Results                                                                                                                             |
+| ---------------------------------------------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Library — Upeka's Reading Room](./03-JavaScript/library/)             | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-JavaScript/library/)                                                        |
+| [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)                     | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-JavaScript/tic-tac-toe/)                                                               |
+| [Restaurant Page — Ceylon & Spice](./03-JavaScript/restaurant-page/)   | 🟢 Completed | [Explore Ceylon & Spice](https://upekar.github.io/the-odin-project/03-JavaScript/restaurant-page/dist/)                                         |
+| [Todo List — Midnight Focus](./03-JavaScript/todo-list/)               | 🟢 Completed | [Explore Midnight Focus](https://upekar.github.io/the-odin-project/03-JavaScript/todo-list/dist/)                                               |
+| [Weather App — Atmos.](./03-JavaScript/weather-app/)                   | 🟢 Completed | [Explore Atmos.](https://upekar.github.io/the-odin-project/03-JavaScript/weather-app/dist/)                                                     |
+| [Recursion](./03-JavaScript/recursion/)                                | 🟢 Completed | Fibonacci & Merge Sort                                                                                                                          |
+| [Linked Lists](./03-JavaScript/linked-lists/)                          | 🟢 Completed | 34/34 tests passed · Extra credit completed                                                                                                     |
+| [HashMap](./03-JavaScript/hash-map/)                                   | 🟢 Completed | 48 test cases · HashSet extra credit                                                                                                            |
+| [Binary Search Trees — TreeLab.](./03-JavaScript/binary-search-trees/) | 🟢 Completed | [Explore TreeLab.](https://upekar.github.io/the-odin-project/03-JavaScript/binary-search-trees/) · 40/40 tests passed                           |
+| [Knights Travails — KnightQuest.](./03-JavaScript/knight-travails/)    | 🟢 Completed | [Explore KnightQuest.](https://upekar.github.io/the-odin-project/03-JavaScript/knight-travails/) · 28 test cases · Exhaustive path verification |
+| [Testing Practice](./03-JavaScript/testing-practice/)                  | 🟢 Completed | 36/36 tests passed · 100% coverage                                                                                                              |
+| Battleship                                                             | ⚪ Upcoming  | —                                                                                                                                               |
 
 ## Project Progress
 
 ```mermaid
 pie showData
     title JavaScript Projects
-    "Completed" : 10
-    "Upcoming" : 2
+    "Completed" : 11
+    "Upcoming" : 1
 ```
 
 ## Technologies & Tools
@@ -105,10 +105,16 @@ pie showData
 - Dynamic Resizing
 - Rehashing
 - Binary Search Trees
-- Breadth-First Search
-- Depth-First Search
 - Tree Traversal Algorithms
 - Tree Balancing
+- Graph Theory
+- Implicit Graph Representation
+- Breadth-First Search
+- Depth-First Search
+- Queue Data Structures
+- Shortest-Path Algorithms
+- Floyd-Warshall Algorithm
+- Exhaustive Path Verification
 
 ### APIs & Browser Technologies
 
@@ -116,6 +122,7 @@ pie showData
 - REST APIs
 - LocalStorage
 - Web Audio API
+- Performance API
 - Visual Crossing Weather API
 
 ### Application Development
@@ -143,23 +150,27 @@ pie showData
 
 ## Software Engineering Practices
 
-| Practice                    | Application                                         |
-| --------------------------- | --------------------------------------------------- |
-| Modular Programming         | Organizing code into reusable modules               |
-| Object-Oriented Programming | Structuring application logic                       |
-| Clean Code                  | Writing readable and maintainable code              |
-| Unit Testing                | Verifying individual functions                      |
-| Test-Driven Development     | Exploring test-first development                    |
-| Code Coverage               | Measuring tested code                               |
-| Algorithm Design            | Solving problems efficiently                        |
-| Data Structures             | Organizing and managing data                        |
-| Error Handling              | Managing invalid inputs and edge cases              |
-| Performance Optimization    | Efficient storage and retrieval                     |
-| Data Visualization          | Transforming algorithms into interactive interfaces |
-| Separation of Concerns      | Separating application logic from presentation      |
-| Version Control             | Tracking development with Git                       |
-| Documentation               | Documenting projects and learning outcomes          |
-| Deployment                  | Publishing applications through GitHub Pages        |
+| Practice                    | Application                                                      |
+| --------------------------- | ---------------------------------------------------------------- |
+| Modular Programming         | Organizing code into reusable modules                            |
+| Object-Oriented Programming | Structuring application logic                                    |
+| Clean Code                  | Writing readable and maintainable code                           |
+| Unit Testing                | Verifying individual functions                                   |
+| Test-Driven Development     | Exploring test-first development                                 |
+| Code Coverage               | Measuring tested code                                            |
+| Exhaustive Testing          | Verifying all possible input combinations within a finite domain |
+| Algorithm Verification      | Comparing results with an independent algorithm                  |
+| Algorithm Design            | Solving problems efficiently                                     |
+| Data Structures             | Organizing and managing data                                     |
+| Error Handling              | Managing invalid inputs and edge cases                           |
+| Performance Optimization    | Efficient storage and retrieval                                  |
+| Performance Measurement     | Measuring algorithm execution time                               |
+| Data Visualization          | Transforming algorithms into interactive interfaces              |
+| Separation of Concerns      | Separating application logic from presentation                   |
+| State Management            | Managing interactive application behavior                        |
+| Version Control             | Tracking development with Git                                    |
+| Documentation               | Documenting projects and learning outcomes                       |
+| Deployment                  | Publishing applications through GitHub Pages                     |
 
 ## Learning Objectives
 
@@ -176,7 +187,10 @@ pie showData
 - [x] Understand breadth-first and depth-first tree traversal
 - [x] Implement tree balancing algorithms
 - [x] Build interactive algorithm visualizations
-- [ ] Understand graph traversal
+- [x] Understand graph traversal
+- [x] Implement shortest-path algorithms
+- [x] Represent implicit graphs
+- [x] Perform exhaustive algorithm verification
 - [ ] Build applications using React
 - [ ] Develop back-end applications
 - [ ] Work with relational databases
