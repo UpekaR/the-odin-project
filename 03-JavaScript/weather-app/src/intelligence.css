@@ -1,0 +1,265 @@
+/* Atmos. Intelligence */
+
+#lifestyle-location {
+    color: var(--accent);
+    font-size: 17px;
+}
+
+.intelligence-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.intelligence-card {
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.intelligence-card h3 {
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.intelligence-description {
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--muted);
+}
+
+/* Clothing */
+
+.clothing-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.clothing-tag {
+    padding: 12px 18px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-size: 13px;
+}
+
+.clothing-tag::before {
+    content: "✓";
+    color: var(--accent);
+    margin-right: 10px;
+}
+
+/* Golden Hour */
+
+.golden-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.golden-card {
+    text-align: center;
+    border-radius: 20px;
+    padding: 30px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.golden-card.morning {
+    background: linear-gradient(145deg, #a97449, #4e526c);
+}
+
+.golden-card.evening {
+    background: linear-gradient(145deg, #ad6245, #49384f);
+}
+
+.golden-card div {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.golden-card p {
+    font-size: 13px;
+    color: #ffe4c5;
+}
+
+.golden-card h3 {
+    font-size: 24px;
+    margin-top: 12px;
+}
+
+/* Moon */
+
+.moon-display {
+    text-align: center;
+    padding: 25px;
+}
+
+#moon-icon {
+    font-size: 120px;
+    filter: drop-shadow(0 0 25px rgba(230, 240, 255, 0.2));
+    margin-bottom: 15px;
+}
+
+#moon-name {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+#moon-illumination,
+#moon-age {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* Ambient Audio */
+
+.ambient-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 30px;
+}
+
+.ambient-controls button {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 18px;
+}
+
+.ambient-controls button.selected {
+    background: var(--accent);
+    color: #172638;
+}
+
+#ambient-volume {
+    display: block;
+    width: 100%;
+    margin: 15px 0;
+    accent-color: var(--accent);
+}
+
+#audio-status {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* Dynamic Surface Effects */
+
+.glass {
+    position: relative;
+}
+
+/* Frosted edges */
+
+body.frozen .glass {
+    background-image:
+        radial-gradient(ellipse at top left,
+            rgba(220, 245, 255, 0.19),
+            transparent 40%),
+        radial-gradient(ellipse at bottom right,
+            rgba(210, 240, 255, 0.12),
+            transparent 35%);
+
+    border-color: rgba(210, 240, 255, 0.45);
+
+    box-shadow:
+        inset 0 0 25px rgba(220, 245, 255, 0.08),
+        0 10px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Condensation */
+
+body[data-weather="rain"] .glass,
+body[data-weather="thunder"] .glass {
+    background-image:
+        radial-gradient(circle at 20% 12%,
+            rgba(220, 240, 255, 0.16) 1px,
+            transparent 3px),
+        radial-gradient(circle at 70% 65%,
+            rgba(220, 240, 255, 0.12) 2px,
+            transparent 4px);
+
+    background-size: 75px 90px, 110px 130px;
+}
+
+/* Heat and sunlight */
+
+body.extreme-heat .glass {
+    background-image: linear-gradient(145deg,
+            rgba(255, 160, 70, 0.16),
+            transparent 65%);
+
+    box-shadow:
+        inset 0 0 35px rgba(255, 180, 90, 0.12),
+        0 0 35px rgba(255, 120, 40, 0.05);
+}
+
+body[data-weather="sun"]:not(.night-mode) .hero {
+    background-image: radial-gradient(ellipse at top right,
+            rgba(255, 230, 150, 0.25),
+            transparent 60%);
+}
+
+/* Foggy surfaces */
+
+body[data-weather="fog"] .glass {
+    backdrop-filter: blur(25px);
+    border-color: rgba(235, 245, 255, 0.2);
+}
+
+/* Cinematic Digital Window */
+
+#window-overlay {
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.45),
+            transparent 55%);
+}
+
+.window-information {
+    text-shadow: 0 5px 35px rgba(0, 0, 0, 0.25);
+}
+
+.window-information h2 {
+    font-weight: 300;
+    letter-spacing: 3px;
+}
+
+#window-temperature {
+    font-size: clamp(90px, 15vw, 180px);
+}
+
+#window-conditions {
+    letter-spacing: 2px;
+}
+
+.window-information small {
+    font-size: 20px;
+    letter-spacing: 5px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .golden-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .golden-card h3 {
+        font-size: 21px;
+    }
+
+    .ambient-controls button {
+        flex: 1 0 40%;
+        font-size: 12px;
+    }
+
+    #moon-icon {
+        font-size: 90px;
+    }
+}

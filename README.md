@@ -46,7 +46,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 | [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)                   | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-JavaScript/tic-tac-toe/)                       |
 | [Restaurant Page — Ceylon & Spice](./03-JavaScript/restaurant-page/) | 🟢 Completed | [Explore Ceylon & Spice](https://upekar.github.io/the-odin-project/03-JavaScript/restaurant-page/dist/) |
 | [Todo List — Midnight Focus](./03-JavaScript/todo-list/)             | 🟢 Completed | [Explore Midnight Focus](https://upekar.github.io/the-odin-project/03-JavaScript/todo-list/dist/)       |
-| Weather App                                                          | ⚪ Upcoming  | —                                                                                                       |
+| [Weather App — Atmos.](./03-JavaScript/weather-app/)                 | 🟢 Completed | [Explore Atmos.](https://upekar.github.io/the-odin-project/03-JavaScript/weather-app/dist/)             |
 | Recursion                                                            | ⚪ Upcoming  | —                                                                                                       |
 | Linked Lists                                                         | ⚪ Upcoming  | —                                                                                                       |
 | HashMap                                                              | ⚪ Upcoming  | —                                                                                                       |
@@ -59,6 +59,8 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 ### Applied Technologies
 
+#### Front-End Development
+
 - HTML5 and CSS3
 - JavaScript (ES6+)
 - CSS Flexbox
@@ -66,11 +68,16 @@ It serves as a collection of hands-on projects and technical implementations, re
 - CSS Custom Properties
 - CSS Transitions and Animations
 - Responsive Web Design
+- Glassmorphism
+- Google Fonts
+- SVG and Lucide Icons
+
+#### JavaScript Programming
+
 - DOM Manipulation
 - Dynamic DOM Rendering
 - Event Handling and Event Delegation
 - Object Constructors and Prototypes
-- JavaScript Classes
 - Object Methods
 - Array Manipulation
 - Factory Functions
@@ -78,27 +85,51 @@ It serves as a collection of hands-on projects and technical implementations, re
 - JavaScript Closures
 - Module Pattern
 - ES6 Modules (Import and Export)
+- JavaScript Classes
 - Encapsulation
 - State Management
 - Recursive Algorithms
 - Minimax Algorithm
 - Asynchronous JavaScript
-- JavaScript Timers (setTimeout and setInterval)
-- Date and Time Manipulation
+- Promises
+- Async/Await
+- Fetch API
+- Error Handling
+
+#### APIs and Browser Technologies
+
+- REST API Integration
+- Visual Crossing Weather API
+- Canvas API
 - Web Audio API
 - LocalStorage
-- JSON Serialization and Deserialization
-- JSON Data Backup and Restoration
-- File API
-- Blob API and Object URLs
+- JSON Serialization
+- JSON Data Processing
+- API Response Caching
+- Intl DateTimeFormat
+- Time Zone Handling
+- RequestAnimationFrame
+- Particle Animation Systems
+- Interactive SVG Data Visualization
+
+#### Application Development
+
 - HTML Forms and Native Validation
 - HTML Dialogs and Modals
 - Client-side Tab Navigation
 - Data-driven UI Rendering
-- Dynamic Search, Filtering and Sorting
 - CRUD Operations
-- SVG and Lucide Icons
-- Google Fonts
+- Search, Filtering and Sorting
+- Persistent Application State
+- Task and Project Management
+- Pomodoro Timer Implementation
+- Dynamic Theme Management
+- Interactive Forecast Charts
+- Weather-based Recommendation Logic
+- Responsive Dashboard Development
+
+#### Development Tools
+
 - npm Package Management
 - Webpack Module Bundling
 - Webpack CLI
@@ -129,17 +160,17 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Code readability and maintainability
 - Reusable functions and modules
 - Data-driven application development
-- Application state management
-- CRUD functionality
-- Data persistence and recovery
-- Data serialization and validation
 - Input validation and error handling
-- Defensive programming
 - Accessibility and responsive design
 - Dependency and package management
 - Module bundling and asset management
 - Development and production build configuration
-- Git ignore configuration for dependencies and generated files
+- Git ignore configuration
+- External API integration
+- Asynchronous application workflows
+- API caching and performance optimization
+- Missing data and network error handling
+- Persistent state management
 - Manual testing and testing checklists
 - Browser-based debugging
 - Version control and documentation
@@ -148,7 +179,7 @@ It serves as a collection of hands-on projects and technical implementations, re
 ## Learning Objectives
 
 - Develop practical full-stack web development skills.
-- Build responsive, accessible, and maintainable web applications.
+- Build responsive, accessible and maintainable web applications.
 - Strengthen algorithmic thinking and problem-solving abilities.
 - Apply object-oriented programming principles.
 - Understand the separation of data, logic and presentation.
@@ -156,8 +187,9 @@ It serves as a collection of hands-on projects and technical implementations, re
 - Understand modern JavaScript development workflows.
 - Explore dependency management and module bundling.
 - Develop dynamic, data-driven user interfaces.
-- Implement client-side data persistence and recovery.
-- Build interactive productivity and task management applications.
+- Integrate external APIs into web applications.
+- Understand asynchronous programming and data processing.
+- Create interactive animations and data visualizations.
 - Explore classical artificial intelligence and decision-making algorithms.
 - Develop software testing and debugging skills.
 - Apply modern software engineering principles.
