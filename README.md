@@ -80,24 +80,6 @@ professional and academic portfolio.
 
 [View Portfolio Repository](https://github.com/UpekaR/upeka-portfolio)
 
-## Project Progress
-
-```mermaid
-pie showData
-    title Completed Projects
-    "Foundations" : 5
-    "Intermediate HTML and CSS" : 2
-    "JavaScript" : 12
-```
-
-| Course                    | Completed Projects | In Progress |
-| ------------------------- | -----------------: | ----------: |
-| Foundations               |                  5 |           0 |
-| Intermediate HTML and CSS |                  2 |           0 |
-| JavaScript                |                 12 |           0 |
-| Advanced HTML and CSS     |                  0 |           1 |
-| **Total**                 |             **19** |       **1** |
-
 ## Automated Testing
 
 | Project             | Test Cases |
@@ -110,18 +92,6 @@ pie showData
 | Testing Practice    |         36 |
 | Battleship          |        128 |
 | **Total**           |    **334** |
-
-```mermaid
-pie showData
-    title Automated Test Distribution
-    "Recursion" : 20
-    "Linked Lists" : 34
-    "HashMap" : 48
-    "Binary Search Trees" : 40
-    "Knights Travails" : 28
-    "Testing Practice" : 36
-    "Battleship" : 128
-```
 
 ## Technologies & Tools
 
@@ -260,24 +230,6 @@ pie showData
 - [ ] Develop back-end applications
 - [ ] Work with relational databases
 - [ ] Build complete full-stack applications
-
-## Milestones
-
-```mermaid
-flowchart TD
-    A[Foundations - 5 Projects] --> B[Intermediate HTML and CSS - 2 Projects]
-    B --> C[JavaScript - 12 Projects]
-    C --> D[Advanced HTML and CSS - Homepage]
-    D --> E[React]
-    E --> F[Databases]
-    F --> G[Node.js]
-    G --> H[Getting Hired]
-
-    style A fill:#26865b,color:#ffffff
-    style B fill:#26865b,color:#ffffff
-    style C fill:#26865b,color:#ffffff
-    style D fill:#d97706,color:#ffffff
-```
 
 ## A Word About My Experience
 
