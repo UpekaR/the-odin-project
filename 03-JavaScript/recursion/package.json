@@ -1,0 +1,10 @@
+{
+    "name": "recursion",
+    "version": "1.0.0",
+    "description": "Exploring recursion with Fibonacci and Merge Sort",
+    "type": "module",
+    "scripts": {
+        "test": "node test.js"
+    },
+    "author": "Upeka Rathnayaka"
+}

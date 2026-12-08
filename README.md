@@ -1,10 +1,17 @@
 # The Odin Project | Full Stack JavaScript
 
+![Progress](https://img.shields.io/badge/Status-In%20Progress-blue?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Projects](https://img.shields.io/badge/Projects-14%20Completed-success?style=flat-square)
+
 ## Overview
 
-This repository documents my full-stack web development journey through [The Odin Project](https://www.theodinproject.com/), an open-source, project-based curriculum designed to develop practical software development skills.
+My learning journey through The Odin Project's Full Stack
+JavaScript curriculum.
 
-It serves as a collection of hands-on projects and technical implementations, reflecting my continuous learning and progression as a developer.
+This repository contains hands-on projects that reflect my
+progress in web development, JavaScript programming,
+software engineering and problem-solving.
 
 ## Curriculum & Progress
 
@@ -40,161 +47,113 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 ### JavaScript
 
-| Project                                                              | Status       | Live Demo                                                                                               |
+| Project                                                              | Status       | Live Demo / Results                                                                                     |
 | -------------------------------------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------- |
 | [Library — Upeka's Reading Room](./03-JavaScript/library/)           | 🟢 Completed | [Explore Reading Room](https://upekar.github.io/the-odin-project/03-JavaScript/library/)                |
 | [Tic Tac Toe — XOXO](./03-JavaScript/tic-tac-toe/)                   | 🟢 Completed | [Play XOXO](https://upekar.github.io/the-odin-project/03-JavaScript/tic-tac-toe/)                       |
 | [Restaurant Page — Ceylon & Spice](./03-JavaScript/restaurant-page/) | 🟢 Completed | [Explore Ceylon & Spice](https://upekar.github.io/the-odin-project/03-JavaScript/restaurant-page/dist/) |
 | [Todo List — Midnight Focus](./03-JavaScript/todo-list/)             | 🟢 Completed | [Explore Midnight Focus](https://upekar.github.io/the-odin-project/03-JavaScript/todo-list/dist/)       |
 | [Weather App — Atmos.](./03-JavaScript/weather-app/)                 | 🟢 Completed | [Explore Atmos.](https://upekar.github.io/the-odin-project/03-JavaScript/weather-app/dist/)             |
-| Recursion                                                            | ⚪ Upcoming  | —                                                                                                       |
+| [Recursion](./03-JavaScript/recursion/)                              | 🟢 Completed | Fibonacci & Merge Sort                                                                                  |
 | Linked Lists                                                         | ⚪ Upcoming  | —                                                                                                       |
 | HashMap                                                              | ⚪ Upcoming  | —                                                                                                       |
 | Binary Search Trees                                                  | ⚪ Upcoming  | —                                                                                                       |
 | Knights Travails                                                     | ⚪ Upcoming  | —                                                                                                       |
-| [Testing Practice](./03-JavaScript/testing-practice/) | 🟢 Completed | 36/36 tests passed · 100% coverage |                                                                                                |
+| [Testing Practice](./03-JavaScript/testing-practice/)                | 🟢 Completed | 36/36 tests passed · 100% coverage                                                                      |
 | Battleship                                                           | ⚪ Upcoming  | —                                                                                                       |
+
+## Project Progress
+
+```mermaid
+pie showData
+    title JavaScript Projects
+    "Completed" : 7
+    "Upcoming" : 5
+```
 
 ## Technologies & Tools
 
-### Applied Technologies
+### Front-End Development
 
-#### Front-End Development
-
-- HTML5 and CSS3
-- JavaScript (ES6+)
-- CSS Flexbox
-- CSS Grid
-- CSS Custom Properties
-- CSS Transitions and Animations
+- HTML5
+- CSS3
+- Flexbox & CSS Grid
 - Responsive Web Design
-- Glassmorphism
-- Google Fonts
-- SVG and Lucide Icons
-
-#### JavaScript Programming
-
+- JavaScript (ES6+)
 - DOM Manipulation
-- Dynamic DOM Rendering
-- Event Handling and Event Delegation
-- Object Constructors and Prototypes
-- Object Methods
-- Array Manipulation
+- SVG & Canvas API
+
+### JavaScript Programming
+
+- Object-Oriented Programming
 - Factory Functions
-- Immediately Invoked Function Expressions (IIFEs)
-- JavaScript Closures
-- Module Pattern
-- ES6 Modules (Import and Export)
-- JavaScript Classes
-- Encapsulation
-- State Management
-- Recursive Algorithms
-- Minimax Algorithm
+- Constructor Functions
+- JavaScript Modules
 - Asynchronous JavaScript
-- Promises
-- Async/Await
+- Promises & Async/Await
+- Recursion & Iteration
+- Sorting Algorithms
+- Algorithm Complexity
+
+### APIs & Browser Technologies
+
 - Fetch API
-- Error Handling
-
-#### APIs and Browser Technologies
-
-- REST API Integration
-- Visual Crossing Weather API
-- Canvas API
-- Web Audio API
+- REST APIs
 - LocalStorage
-- JSON Serialization
-- JSON Data Processing
-- API Response Caching
-- Intl DateTimeFormat
-- Time Zone Handling
-- RequestAnimationFrame
-- Particle Animation Systems
-- Interactive SVG Data Visualization
+- Web Audio API
+- Visual Crossing Weather API
 
-#### Application Development
+### Application Development
 
-- HTML Forms and Native Validation
-- HTML Dialogs and Modals
-- Client-side Tab Navigation
-- Data-driven UI Rendering
-- CRUD Operations
-- Search, Filtering and Sorting
-- Persistent Application State
-- Task and Project Management
-- Pomodoro Timer Implementation
-- Dynamic Theme Management
-- Interactive Forecast Charts
-- Weather-based Recommendation Logic
-- Responsive Dashboard Development
+- Node.js
+- npm
+- Webpack
+- Jest
+- Babel
+- Node.js Assert
 
-#### Development Tools
+### Development Tools
 
-- npm Package Management
-- Webpack Module Bundling
-- Webpack CLI
-- Webpack Dev Server
-- HTML Webpack Plugin
-- CSS Loader and Style Loader
-- Webpack Asset Modules
-- Image Asset Management
-- Development and Production Builds
-- Git and GitHub
-- GitHub Pages
 - Visual Studio Code
-- Browser Developer Tools
+- Git & GitHub
+- GitHub Pages
+- Chrome Developer Tools
+- Mermaid Diagrams
 
 ### Upcoming Technologies
 
-- Jest
 - React
-- Node.js
 - Express.js
 - PostgreSQL
 
 ## Software Engineering Practices
 
-- Modular application architecture
-- Separation of concerns
-- Object-oriented programming
-- Code readability and maintainability
-- Reusable functions and modules
-- Data-driven application development
-- Input validation and error handling
-- Accessibility and responsive design
-- Dependency and package management
-- Module bundling and asset management
-- Development and production build configuration
-- Git ignore configuration
-- External API integration
-- Asynchronous application workflows
-- API caching and performance optimization
-- Missing data and network error handling
-- Persistent state management
-- Manual testing and testing checklists
-- Browser-based debugging
-- Version control and documentation
-- Incremental development
+| Practice                    | Application                                  |
+| --------------------------- | -------------------------------------------- |
+| Modular Programming         | Organizing code into reusable modules        |
+| Object-Oriented Programming | Structuring application logic                |
+| Clean Code                  | Writing readable and maintainable code       |
+| Unit Testing                | Verifying individual functions               |
+| Test-Driven Development     | Exploring test-first development             |
+| Code Coverage               | Measuring tested code                        |
+| Algorithm Design            | Solving problems efficiently                 |
+| Version Control             | Tracking development with Git                |
+| Documentation               | Documenting projects and learning outcomes   |
+| Deployment                  | Publishing applications through GitHub Pages |
 
 ## Learning Objectives
 
-- Develop practical full-stack web development skills.
-- Build responsive, accessible and maintainable web applications.
-- Strengthen algorithmic thinking and problem-solving abilities.
-- Apply object-oriented programming principles.
-- Understand the separation of data, logic and presentation.
-- Develop modular and reusable software components.
-- Understand modern JavaScript development workflows.
-- Explore dependency management and module bundling.
-- Develop dynamic, data-driven user interfaces.
-- Integrate external APIs into web applications.
-- Understand asynchronous programming and data processing.
-- Create interactive animations and data visualizations.
-- Explore classical artificial intelligence and decision-making algorithms.
-- Develop software testing and debugging skills.
-- Apply modern software engineering principles.
-- Transform creative ideas into functional web applications.
-- Build a comprehensive portfolio through hands-on projects.
+- [x] Build responsive websites
+- [x] Develop interactive JavaScript applications
+- [x] Work with external APIs
+- [x] Understand modular JavaScript
+- [x] Write automated unit tests
+- [x] Understand recursion and sorting algorithms
+- [ ] Implement fundamental data structures
+- [ ] Build applications using React
+- [ ] Develop back-end applications
+- [ ] Work with relational databases
+- [ ] Build complete full-stack applications
 
 ## Learning Resource
 
@@ -206,8 +165,8 @@ It serves as a collection of hands-on projects and technical implementations, re
 
 Information Systems | Software Development | Cybersecurity
 
-[GitHub](https://github.com/UpekaR)
+[GitHub Profile](https://github.com/UpekaR)
 
 ---
 
-_This repository is continuously updated as I progress through the curriculum._
+One project at a time. One step closer. 🚀
