@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>TreeLab. | Binary Search Tree Visualizer</title>
+
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<header class="header">
+			<div>
+				<div class="brand">TreeLab<span>.</span></div>
+				<p>Where data grows in order.</p>
+			</div>
+
+			<span class="tag">DATA STRUCTURE PLAYGROUND</span>
+		</header>
+
+		<main class="container">
+			<section class="intro">
+				<span class="eyebrow">THE ODIN PROJECT / JAVASCRIPT</span>
+				<h1>Explore binary search trees.</h1>
+				<p>Build, manipulate, traverse and balance your own tree.</p>
+			</section>
+
+			<section class="stats">
+				<article class="stat-card">
+					<span>Total nodes</span>
+					<strong id="node-count">0</strong>
+				</article>
+
+				<article class="stat-card">
+					<span>Tree height</span>
+					<strong id="tree-height">0</strong>
+				</article>
+
+				<article class="stat-card">
+					<span>Root value</span>
+					<strong id="root-value">—</strong>
+				</article>
+
+				<article class="stat-card">
+					<span>Tree status</span>
+					<strong id="balance-status">Balanced</strong>
+				</article>
+			</section>
+
+			<div class="workspace">
+				<aside class="sidebar">
+					<section class="panel">
+						<h2>Tree operations</h2>
+						<p>Enter a value to interact with the tree.</p>
+
+						<label for="node-input">Node value</label>
+
+						<input
+							type="number"
+							id="node-input"
+							placeholder="e.g. 42"
+							min="-9999"
+							max="9999"
+							step="1"
+						/>
+
+						<div class="button-grid">
+							<button id="insert-btn" class="primary">+ Insert</button>
+
+							<button id="delete-btn" class="danger">Delete</button>
+
+							<button id="search-btn">Search</button>
+							<button id="inspect-btn">Inspect</button>
+						</div>
+					</section>
+
+					<section class="panel">
+						<h2>Tree management</h2>
+
+						<label for="array-input"> Custom values </label>
+
+						<input type="text" id="array-input" placeholder="8, 4, 12, 2, 6" />
+
+						<div class="stack">
+							<button id="build-btn">Build custom tree</button>
+							<button id="random-btn">Generate random tree</button>
+							<button id="unbalance-btn">Unbalance tree</button>
+							<button id="rebalance-btn" class="primary">Rebalance tree</button>
+							<button id="reset-btn">Reset tree</button>
+							<button id="clear-btn" class="danger">Clear tree</button>
+						</div>
+					</section>
+
+					<section class="panel">
+						<h2>Node inspector</h2>
+
+						<div class="inspector-row">
+							<span>Value</span>
+							<strong id="inspect-value">—</strong>
+						</div>
+
+						<div class="inspector-row">
+							<span>Height</span>
+							<strong id="inspect-height">—</strong>
+						</div>
+
+						<div class="inspector-row">
+							<span>Depth</span>
+							<strong id="inspect-depth">—</strong>
+						</div>
+
+						<div class="inspector-row">
+							<span>Left child</span>
+							<strong id="inspect-left">—</strong>
+						</div>
+
+						<div class="inspector-row">
+							<span>Right child</span>
+							<strong id="inspect-right">—</strong>
+						</div>
+					</section>
+				</aside>
+
+				<div class="main-content">
+					<section class="panel visualization-panel">
+						<div class="panel-header">
+							<div>
+								<h2>Tree visualization</h2>
+								<p>Select any node to inspect it.</p>
+							</div>
+
+							<span class="live-label">● LIVE</span>
+						</div>
+
+						<div id="tree-container">
+							<svg id="tree-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+						</div>
+
+						<div class="legend">
+							<span><i class="root-dot"></i> Root</span>
+							<span><i class="node-dot"></i> Node</span>
+							<span><i class="selected-dot"></i> Selected</span>
+							<span><i class="visited-dot"></i> Visited</span>
+						</div>
+
+						<div id="status-message" role="status">
+							Tree initialized successfully.
+						</div>
+					</section>
+
+					<section class="panel">
+						<div class="panel-header">
+							<div>
+								<h2>Tree traversal</h2>
+								<p>Explore how algorithms visit each node.</p>
+							</div>
+						</div>
+
+						<div class="traversal-buttons">
+							<button data-traversal="levelOrderForEach">Level order</button>
+
+							<button data-traversal="preOrderForEach">Preorder</button>
+
+							<button data-traversal="inOrderForEach">Inorder</button>
+
+							<button data-traversal="postOrderForEach">Postorder</button>
+						</div>
+
+						<div class="traversal-controls">
+							<label for="speed-input">Animation speed</label>
+
+							<input
+								type="range"
+								id="speed-input"
+								min="100"
+								max="1000"
+								value="500"
+							/>
+
+							<button id="stop-btn">Stop</button>
+						</div>
+
+						<div id="traversal-description">
+							Select a traversal algorithm to begin.
+						</div>
+
+						<div id="traversal-result"></div>
+					</section>
+
+					<section class="panel">
+						<h2>Traversal results</h2>
+
+						<div class="results-grid">
+							<article class="result-card">
+								<h3>Level order</h3>
+								<span>Breadth-first search</span>
+								<p id="level-result">—</p>
+							</article>
+
+							<article class="result-card">
+								<h3>Preorder</h3>
+								<span>Root → Left → Right</span>
+								<p id="pre-result">—</p>
+							</article>
+
+							<article class="result-card">
+								<h3>Inorder</h3>
+								<span>Left → Root → Right</span>
+								<p id="in-result">—</p>
+							</article>
+
+							<article class="result-card">
+								<h3>Postorder</h3>
+								<span>Left → Right → Root</span>
+								<p id="post-result">—</p>
+							</article>
+						</div>
+					</section>
+
+					<section class="panel">
+						<div class="panel-header">
+							<h2>Operation history</h2>
+							<button id="clear-history-btn">Clear</button>
+						</div>
+
+						<div id="operation-history"></div>
+					</section>
+				</div>
+			</div>
+
+			<section class="panel complexity-panel">
+				<h2>Algorithm complexity</h2>
+
+				<div class="table-wrapper">
+					<table>
+						<thead>
+							<tr>
+								<th>Operation</th>
+								<th>Balanced</th>
+								<th>Worst case</th>
+							</tr>
+						</thead>
+
+						<tbody>
+							<tr>
+								<td>Search</td>
+								<td>O(log n)</td>
+								<td>O(n)</td>
+							</tr>
+							<tr>
+								<td>Insertion</td>
+								<td>O(log n)</td>
+								<td>O(n)</td>
+							</tr>
+							<tr>
+								<td>Deletion</td>
+								<td>O(log n)</td>
+								<td>O(n)</td>
+							</tr>
+							<tr>
+								<td>Traversal</td>
+								<td>O(n)</td>
+								<td>O(n)</td>
+							</tr>
+							<tr>
+								<td>Balance check</td>
+								<td>O(n)</td>
+								<td>O(n)</td>
+							</tr>
+							<tr>
+								<td>Rebalance</td>
+								<td>O(n)</td>
+								<td>O(n)</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<p>Designed & developed by Upeka Rathnayaka</p>
+
+			<a
+				href="https://github.com/UpekaR/the-odin-project"
+				target="_blank"
+				rel="noopener noreferrer"
+			>
+				GitHub
+			</a>
+
+			<span>·</span>
+
+			<a
+				href="https://www.theodinproject.com/lessons/javascript-binary-search-trees"
+				target="_blank"
+				rel="noopener noreferrer"
+			>
+				The Odin Project
+			</a>
+		</footer>
+
+		<script type="module" src="script.js"></script>
+	</body>
+</html>

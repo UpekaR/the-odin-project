@@ -1,0 +1,11 @@
+{
+    "name": "binary-search-trees",
+    "version": "1.0.0",
+    "description": "Balanced binary search tree implementation in JavaScript",
+    "type": "module",
+    "scripts": {
+        "start": "node main.js",
+        "test": "node test.js"
+    },
+    "author": "Upeka Rathnayaka"
+}
