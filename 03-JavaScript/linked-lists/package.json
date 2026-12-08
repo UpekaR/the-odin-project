@@ -1,0 +1,11 @@
+{
+    "name": "linked-lists",
+    "version": "1.0.0",
+    "description": "Exploring singly linked lists in JavaScript",
+    "type": "module",
+    "scripts": {
+        "start": "node main.js",
+        "test": "node test.js"
+    },
+    "author": "Upeka Rathnayaka"
+}
