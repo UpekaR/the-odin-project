@@ -2,7 +2,8 @@
 
 ![Progress](https://img.shields.io/badge/Status-In%20Progress-blue?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Projects](https://img.shields.io/badge/Projects-18%20Completed-success?style=flat-square)
+![Projects](https://img.shields.io/badge/Projects-19%20Completed-success?style=flat-square)
+![JavaScript Course](https://img.shields.io/badge/JavaScript-Completed-success?style=flat-square)
 
 ## Overview
 
@@ -15,16 +16,16 @@ software engineering and problem-solving.
 
 ## Curriculum & Progress
 
-| Course                    | Status         |
-| ------------------------- | -------------- |
-| Foundations               | 🟢 Completed   |
-| Intermediate HTML and CSS | 🟢 Completed   |
-| JavaScript                | 🟡 In Progress |
-| Advanced HTML and CSS     | ⚪ Upcoming    |
-| React                     | ⚪ Upcoming    |
-| Databases                 | ⚪ Upcoming    |
-| Node.js                   | ⚪ Upcoming    |
-| Getting Hired             | ⚪ Upcoming    |
+| Course                    | Status       |
+| ------------------------- | ------------ |
+| Foundations               | 🟢 Completed |
+| Intermediate HTML and CSS | 🟢 Completed |
+| JavaScript                | 🟢 Completed |
+| Advanced HTML and CSS     | ⚪ Upcoming  |
+| React                     | ⚪ Upcoming  |
+| Databases                 | ⚪ Upcoming  |
+| Node.js                   | ⚪ Upcoming  |
+| Getting Hired             | ⚪ Upcoming  |
 
 ## Projects
 
@@ -60,15 +61,48 @@ software engineering and problem-solving.
 | [Binary Search Trees — TreeLab.](./03-JavaScript/binary-search-trees/) | 🟢 Completed | [Explore TreeLab.](https://upekar.github.io/the-odin-project/03-JavaScript/binary-search-trees/) · 40/40 tests passed                           |
 | [Knights Travails — KnightQuest.](./03-JavaScript/knight-travails/)    | 🟢 Completed | [Explore KnightQuest.](https://upekar.github.io/the-odin-project/03-JavaScript/knight-travails/) · 28 test cases · Exhaustive path verification |
 | [Testing Practice](./03-JavaScript/testing-practice/)                  | 🟢 Completed | 36/36 tests passed · 100% coverage                                                                                                              |
-| Battleship                                                             | ⚪ Upcoming  | —                                                                                                                                               |
+| [Battleship — FleetCommand.](./03-JavaScript/battleship/)              | 🟢 Completed | [Play FleetCommand.](https://upekar.github.io/the-odin-project/03-JavaScript/battleship/) · 128/128 tests passed · All extra credit features    |
 
 ## Project Progress
 
 ```mermaid
 pie showData
-    title JavaScript Projects
-    "Completed" : 11
-    "Upcoming" : 1
+    title Completed Projects
+    "Foundations" : 5
+    "Intermediate HTML and CSS" : 2
+    "JavaScript" : 12
+```
+
+| Course                    | Completed Projects |
+| ------------------------- | -----------------: |
+| Foundations               |                  5 |
+| Intermediate HTML and CSS |                  2 |
+| JavaScript                |                 12 |
+| **Total**                 |             **19** |
+
+## Automated Testing
+
+| Project             | Test Cases |
+| ------------------- | ---------: |
+| Recursion           |         20 |
+| Linked Lists        |         34 |
+| HashMap             |         48 |
+| Binary Search Trees |         40 |
+| Knights Travails    |         28 |
+| Testing Practice    |         36 |
+| Battleship          |        128 |
+| **Total**           |    **334** |
+
+```mermaid
+pie showData
+    title Automated Test Distribution
+    "Recursion" : 20
+    "Linked Lists" : 34
+    "HashMap" : 48
+    "Binary Search Trees" : 40
+    "Knights Travails" : 28
+    "Testing Practice" : 36
+    "Battleship" : 128
 ```
 
 ## Technologies & Tools
@@ -83,6 +117,8 @@ pie showData
 - DOM Manipulation
 - SVG & Canvas API
 - Interactive Data Visualization
+- Drag and Drop API
+- Event-Driven Programming
 
 ### JavaScript Programming
 
@@ -115,6 +151,10 @@ pie showData
 - Shortest-Path Algorithms
 - Floyd-Warshall Algorithm
 - Exhaustive Path Verification
+- Heuristic Algorithms
+- Minimax Algorithm
+- Game-State Management
+- Computer Opponent Strategies
 
 ### APIs & Browser Technologies
 
@@ -150,27 +190,28 @@ pie showData
 
 ## Software Engineering Practices
 
-| Practice                    | Application                                                      |
-| --------------------------- | ---------------------------------------------------------------- |
-| Modular Programming         | Organizing code into reusable modules                            |
-| Object-Oriented Programming | Structuring application logic                                    |
-| Clean Code                  | Writing readable and maintainable code                           |
-| Unit Testing                | Verifying individual functions                                   |
-| Test-Driven Development     | Exploring test-first development                                 |
-| Code Coverage               | Measuring tested code                                            |
-| Exhaustive Testing          | Verifying all possible input combinations within a finite domain |
-| Algorithm Verification      | Comparing results with an independent algorithm                  |
-| Algorithm Design            | Solving problems efficiently                                     |
-| Data Structures             | Organizing and managing data                                     |
-| Error Handling              | Managing invalid inputs and edge cases                           |
-| Performance Optimization    | Efficient storage and retrieval                                  |
-| Performance Measurement     | Measuring algorithm execution time                               |
-| Data Visualization          | Transforming algorithms into interactive interfaces              |
-| Separation of Concerns      | Separating application logic from presentation                   |
-| State Management            | Managing interactive application behavior                        |
-| Version Control             | Tracking development with Git                                    |
-| Documentation               | Documenting projects and learning outcomes                       |
-| Deployment                  | Publishing applications through GitHub Pages                     |
+| Practice                    | Application                                         |
+| --------------------------- | --------------------------------------------------- |
+| Modular Programming         | Organizing code into reusable modules               |
+| Object-Oriented Programming | Structuring application logic                       |
+| Clean Code                  | Writing readable and maintainable code              |
+| Unit Testing                | Verifying individual functions                      |
+| Test-Driven Development     | Developing functionality through tests              |
+| Code Coverage               | Measuring tested code                               |
+| Exhaustive Testing          | Verifying finite input combinations                 |
+| Algorithm Verification      | Comparing independent algorithm results             |
+| Algorithm Design            | Solving problems efficiently                        |
+| Data Structures             | Organizing and managing data                        |
+| Error Handling              | Managing invalid inputs and edge cases              |
+| Performance Optimization    | Efficient storage and retrieval                     |
+| Performance Measurement     | Measuring algorithm execution time                  |
+| Data Visualization          | Transforming algorithms into interactive interfaces |
+| Separation of Concerns      | Separating logic from presentation                  |
+| State Management            | Managing interactive application behavior           |
+| Event-Driven Architecture   | Responding to user interactions                     |
+| Version Control             | Tracking development with Git                       |
+| Documentation               | Documenting projects and learning outcomes          |
+| Deployment                  | Publishing applications through GitHub Pages        |
 
 ## Learning Objectives
 
@@ -191,10 +232,33 @@ pie showData
 - [x] Implement shortest-path algorithms
 - [x] Represent implicit graphs
 - [x] Perform exhaustive algorithm verification
+- [x] Apply Test-Driven Development
+- [x] Build modular game engines
+- [x] Implement intelligent computer opponents
+- [x] Manage complex application states
+- [x] Develop local multiplayer applications
+- [ ] Master advanced CSS techniques
 - [ ] Build applications using React
 - [ ] Develop back-end applications
 - [ ] Work with relational databases
 - [ ] Build complete full-stack applications
+
+## Milestones
+
+```mermaid
+flowchart TD
+    A[Foundations - 5 Projects] --> B[Intermediate HTML and CSS - 2 Projects]
+    B --> C[JavaScript - 12 Projects]
+    C --> D[Advanced HTML and CSS]
+    D --> E[React]
+    E --> F[Databases]
+    F --> G[Node.js]
+    G --> H[Getting Hired]
+
+    style A fill:#26865b,color:#ffffff
+    style B fill:#26865b,color:#ffffff
+    style C fill:#26865b,color:#ffffff
+```
 
 ## Learning Resource
 

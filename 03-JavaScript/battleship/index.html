@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>FleetCommand. | Tactical Naval Strategy</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header class="header">
+			<div class="brand">
+				<span class="anchor">⚓</span>
+				<div>
+					<h1>FleetCommand<span>.</span></h1>
+					<p>TACTICAL NAVAL STRATEGY</p>
+				</div>
+			</div>
+
+			<div class="header-actions">
+				<button id="sound-toggle">🔊 Sound</button>
+				<input
+					id="volume"
+					type="range"
+					min="0"
+					max="1"
+					step="0.05"
+					value="0.25"
+					aria-label="Sound volume"
+				/>
+				<button id="new-game">New Game</button>
+			</div>
+		</header>
+
+		<main>
+			<section class="intro">
+				<span class="eyebrow">NAVAL OPERATIONS CENTER</span>
+				<h2>Think. Strike. Conquer.</h2>
+				<p>Command your fleet. Control the ocean.</p>
+			</section>
+
+			<section id="settings" class="panel settings">
+				<h3>Mission Configuration</h3>
+
+				<div class="settings-grid">
+					<label>
+						Game Mode
+						<select id="game-mode">
+							<option value="single">Player vs Computer</option>
+							<option value="multi">Local Multiplayer</option>
+						</select>
+					</label>
+
+					<label id="difficulty-field">
+						Difficulty
+						<select id="difficulty">
+							<option value="easy">Easy — Cadet</option>
+							<option value="medium" selected>Medium — Commander</option>
+							<option value="hard">Hard — Admiral</option>
+						</select>
+					</label>
+
+					<label>
+						Player One
+						<input id="player-one" value="Commander" maxlength="24" />
+					</label>
+
+					<label id="player-two-field" hidden>
+						Player Two
+						<input id="player-two" value="Captain" maxlength="24" />
+					</label>
+				</div>
+
+				<button id="configure-game" class="primary">Prepare Mission</button>
+			</section>
+
+			<section class="mission-status panel">
+				<span id="phase-label" class="eyebrow">FLEET PLACEMENT</span>
+				<h3 id="status-title">Prepare your fleet</h3>
+				<p id="status-message" role="status">
+					Select a ship and place it on your board.
+				</p>
+			</section>
+
+			<section id="placement-section" class="panel">
+				<div class="section-heading">
+					<div>
+						<span class="eyebrow">DEPLOYMENT</span>
+						<h3 id="placement-title">Your Fleet</h3>
+					</div>
+					<span id="placement-count">0 / 5 deployed</span>
+				</div>
+
+				<div class="placement-layout">
+					<aside>
+						<div id="fleet-selection"></div>
+
+						<div class="placement-actions">
+							<button id="rotate">↻ Horizontal</button>
+							<button id="randomize">⤨ Randomize Fleet</button>
+							<button id="clear-fleet">Clear Fleet</button>
+							<button id="start-battle" class="primary">Start Battle</button>
+						</div>
+
+						<p class="hint">
+							Select or drag a ship onto the board. Press R to rotate.
+						</p>
+					</aside>
+
+					<div id="placement-board" class="board"></div>
+				</div>
+			</section>
+
+			<section id="battle-section" hidden>
+				<div id="statistics" class="statistics"></div>
+
+				<div class="battle-layout">
+					<article class="panel board-panel">
+						<span class="eyebrow">DEFENSIVE WATERS</span>
+						<h3 id="own-board-title">Your Fleet</h3>
+						<div id="own-board" class="board"></div>
+						<div id="own-fleet" class="fleet-status"></div>
+					</article>
+
+					<article class="panel board-panel">
+						<span class="eyebrow">TARGET WATERS</span>
+						<h3 id="enemy-board-title">Enemy Fleet</h3>
+						<div id="enemy-board" class="board"></div>
+						<div id="enemy-fleet" class="fleet-status"></div>
+					</article>
+				</div>
+
+				<div class="legend">
+					<span><i class="swatch water"></i> Water</span>
+					<span><i class="swatch ship"></i> Ship</span>
+					<span><i class="swatch miss"></i> Miss</span>
+					<span><i class="swatch hit"></i> Hit</span>
+					<span><i class="swatch sunk"></i> Sunk</span>
+				</div>
+
+				<section class="panel">
+					<div class="section-heading">
+						<h3>Battle Log</h3>
+						<span id="turn-count">0 attacks</span>
+					</div>
+					<div id="battle-log" class="battle-log"></div>
+				</section>
+			</section>
+		</main>
+
+		<div id="privacy-screen" class="overlay" hidden>
+			<div class="modal">
+				<div class="modal-icon">⚓</div>
+				<span class="eyebrow">CLASSIFIED OPERATIONS</span>
+				<h2 id="privacy-title">Pass the device</h2>
+				<p id="privacy-message"></p>
+				<button id="privacy-continue" class="primary">I'm Ready</button>
+			</div>
+		</div>
+
+		<div id="result-screen" class="overlay" hidden>
+			<div class="modal">
+				<div id="result-icon" class="modal-icon">🏆</div>
+				<span class="eyebrow">MISSION COMPLETE</span>
+				<h2 id="result-title">Victory!</h2>
+				<p id="result-message"></p>
+				<div id="result-stats"></div>
+				<button id="play-again" class="primary">New Mission</button>
+				<button id="view-results">View Battlefield</button>
+			</div>
+		</div>
+
+		<footer>
+			<p>FleetCommand. — Think. Strike. Conquer.</p>
+			<p>Designed & developed by Upeka Rathnayaka</p>
+			<a href="https://github.com/UpekaR/the-odin-project">
+				GitHub Repository ↗
+			</a>
+		</footer>
+
+		<script type="module" src="src/index.js"></script>
+	</body>
+</html>
