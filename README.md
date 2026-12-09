@@ -11,6 +11,8 @@ This repository contains hands-on projects that reflect my
 progress in web development, JavaScript programming,
 software engineering and problem-solving.
 
+**22 completed curriculum projects · 334 automated test cases written**
+
 ## Curriculum & Progress
 
 | Course                    | Status                   |
@@ -18,11 +20,11 @@ software engineering and problem-solving.
 | Foundations               | 🟢&nbsp;Completed        |
 | Intermediate HTML and CSS | 🟢&nbsp;Completed        |
 | JavaScript                | 🟢&nbsp;Completed        |
-| Advanced HTML and CSS     | 🟡&nbsp;In&nbsp;Progress |
+| Advanced HTML and CSS     | 🟢&nbsp;Completed        |
 | React                     | ⚪&nbsp;Upcoming         |
 | Databases                 | ⚪&nbsp;Upcoming         |
 | Node.js                   | ⚪&nbsp;Upcoming         |
-| Getting Hired             | ⚪&nbsp;Upcoming         |
+| Getting Hired             | 🟡&nbsp;In&nbsp;Progress |
 
 ## Projects
 
@@ -62,18 +64,37 @@ software engineering and problem-solving.
 
 ### Advanced HTML and CSS
 
-| Project                                                          | Status                   | Live Demo                                                      |
-| ---------------------------------------------------------------- | ------------------------ | -------------------------------------------------------------- |
-| [Homepage — Upeka's Portfolio](./04-advanced-HTML-CSS/homepage/) | 🟡&nbsp;In&nbsp;Progress | [Explore Portfolio](https://upekar.github.io/upeka-portfolio/) |
+| Project                                                          | Status            | Live Demo                                                      |
+| ---------------------------------------------------------------- | ----------------- | -------------------------------------------------------------- |
+| [Homepage — Upeka's Portfolio](./04-advanced-HTML-CSS/homepage/) | 🟢&nbsp;Completed | [Explore Portfolio](https://upekar.github.io/upeka-portfolio/) |
 
 Rather than creating another standalone practice website,
 I decided to use the Homepage assignment to improve my
 existing professional and academic portfolio.
 
+The result is a responsive technical portfolio featuring
+12 main pages, interactive coding demonstrations,
+searchable project collections, light and dark themes,
+and dynamic WordPress REST API integration.
+
 The project is developed and maintained in a dedicated
-repository.
+repository to avoid duplicating source code.
 
 [View Portfolio Repository](https://github.com/UpekaR/upeka-portfolio)
+
+### Getting Hired
+
+| Project                                                                | Status            | Professional Resource                                                                                         |
+| ---------------------------------------------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| [Building Your Personal Website](./08-getting-hired/personal-website/) | 🟢&nbsp;Completed | [Technical Portfolio](https://upekar.github.io/upeka-portfolio/) · [WordPress](https://upekarathnayaka.tech/) |
+| [Building Your Resume](./08-getting-hired/resume/)                     | 🟢&nbsp;Completed | [Professional Profile](https://www.linkedin.com/in/upeka-rathnayaka/)                                         |
+
+These projects bring together my technical learning,
+professional experience, academic research and
+open-source contributions.
+
+My existing resume has been prepared, with an updated
+version to be made available through my personal portfolio.
 
 ## Automated Testing
 
@@ -102,6 +123,11 @@ repository.
 - Interactive Data Visualization
 - Drag and Drop API
 - Event-Driven Programming
+- CSS Custom Properties
+- Responsive Navigation
+- Light and Dark Themes
+- Reduced-Motion Support
+- Semantic HTML & Accessibility
 
 ### JavaScript Programming
 
@@ -147,6 +173,11 @@ repository.
 - Web Audio API
 - Performance API
 - Visual Crossing Weather API
+- WordPress REST API
+- Intersection Observer API
+- JSON Data Processing
+- API Pagination
+- Dynamic Content Rendering
 
 ### Application Development
 
@@ -173,28 +204,33 @@ repository.
 
 ## Software Engineering Practices
 
-| Practice                    | Application                                         |
-| --------------------------- | --------------------------------------------------- |
-| Modular Programming         | Organizing code into reusable modules               |
-| Object-Oriented Programming | Structuring application logic                       |
-| Clean Code                  | Writing readable and maintainable code              |
-| Unit Testing                | Verifying individual functions                      |
-| Test-Driven Development     | Developing functionality through tests              |
-| Code Coverage               | Measuring tested code                               |
-| Exhaustive Testing          | Verifying finite input combinations                 |
-| Algorithm Verification      | Comparing independent algorithm results             |
-| Algorithm Design            | Solving problems efficiently                        |
-| Data Structures             | Organizing and managing data                        |
-| Error Handling              | Managing invalid inputs and edge cases              |
-| Performance Optimization    | Efficient storage and retrieval                     |
-| Performance Measurement     | Measuring algorithm execution time                  |
-| Data Visualization          | Transforming algorithms into interactive interfaces |
-| Separation of Concerns      | Separating logic from presentation                  |
-| State Management            | Managing interactive application behavior           |
-| Event-Driven Architecture   | Responding to user interactions                     |
-| Version Control             | Tracking development with Git                       |
-| Documentation               | Documenting projects and learning outcomes          |
-| Deployment                  | Publishing applications through GitHub Pages        |
+| Practice                    | Application                                          |
+| --------------------------- | ---------------------------------------------------- |
+| Modular Programming         | Organizing code into reusable modules                |
+| Object-Oriented Programming | Structuring application logic                        |
+| Clean Code                  | Writing readable and maintainable code               |
+| Unit Testing                | Verifying individual functions                       |
+| Test-Driven Development     | Developing functionality through tests               |
+| Code Coverage               | Measuring tested code                                |
+| Exhaustive Testing          | Verifying finite input combinations                  |
+| Algorithm Verification      | Comparing independent algorithm results              |
+| Algorithm Design            | Solving problems efficiently                         |
+| Data Structures             | Organizing and managing data                         |
+| Error Handling              | Managing invalid inputs and edge cases               |
+| Performance Optimization    | Efficient storage and retrieval                      |
+| Performance Measurement     | Measuring algorithm execution time                   |
+| Data Visualization          | Transforming algorithms into interactive interfaces  |
+| Separation of Concerns      | Separating logic from presentation                   |
+| State Management            | Managing interactive application behavior            |
+| Event-Driven Architecture   | Responding to user interactions                      |
+| Version Control             | Tracking development with Git                        |
+| Documentation               | Documenting projects and learning outcomes           |
+| Deployment                  | Publishing applications through GitHub Pages         |
+| Responsive Design           | Supporting desktop, tablet and mobile devices        |
+| API Integration             | Connecting independent platforms through REST APIs   |
+| Graceful Degradation        | Providing fallback content when APIs are unavailable |
+| Component Reusability       | Maintaining shared styles and functionality          |
+| Accessibility               | Supporting keyboard navigation and user preferences  |
 
 ## Learning Objectives
 
@@ -220,7 +256,13 @@ repository.
 - [x] Implement intelligent computer opponents
 - [x] Manage complex application states
 - [x] Develop local multiplayer applications
-- [ ] Master advanced CSS techniques
+- [x] Apply advanced CSS techniques
+- [x] Build a responsive professional portfolio
+- [x] Implement persistent light and dark themes
+- [x] Integrate the WordPress REST API
+- [x] Implement dynamic search and filtering
+- [x] Build a personal website
+- [x] Prepare a professional resume
 - [ ] Build applications using React
 - [ ] Develop back-end applications
 - [ ] Work with relational databases
@@ -257,7 +299,9 @@ turn out to be the ones that teach us the most.
 Information Systems | Software Development | Cybersecurity
 
 - [GitHub Profile](https://github.com/UpekaR)
-- [Personal Portfolio](https://upekar.github.io/upeka-portfolio/)
+- [Technical Portfolio](https://upekar.github.io/upeka-portfolio/)
+- [WordPress Website](https://upekarathnayaka.tech/)
+- [LinkedIn](https://www.linkedin.com/in/upeka-rathnayaka/)
 
 ---
 
