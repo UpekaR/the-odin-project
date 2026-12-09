@@ -22,9 +22,9 @@ software engineering and problem-solving.
 | JavaScript                | 🟢&nbsp;Completed        |
 | Advanced HTML and CSS     | 🟢&nbsp;Completed        |
 | React                     | ⚪&nbsp;Upcoming         |
-| Databases                 | ⚪&nbsp;Upcoming         |
+| Databases                 | 🟡&nbsp;In&nbsp;Progress |
 | Node.js                   | ⚪&nbsp;Upcoming         |
-| Getting Hired             | 🟡&nbsp;In&nbsp;Progress |
+| Getting Hired             | 🟢&nbsp;Completed        |
 
 ## Projects
 
