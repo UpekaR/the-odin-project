@@ -1,78 +1,66 @@
-# Homepage — Upeka's Portfolio
+# Homepage — Upeka's Technical Portfolio
 
-![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+> Curious by nature. A builder by choice.
 
-> Minimal in appearance. Rich in substance.
+**Course:** Advanced HTML and CSS  
+**Status:** 🟢 Completed
 
-## About
+## Overview
 
-Project 20 of The Odin Project's Full Stack JavaScript
-curriculum.
+Instead of building another standalone practice website,
+I used the Homepage assignment to transform my existing
+portfolio into a comprehensive technical and academic platform.
 
-Instead of creating another standalone practice website,
-I decided to improve my existing personal portfolio and
-turn this assignment into something meaningful for my
-academic and professional journey.
+## Project at a Glance
 
-## Project Links
+| Feature                           | Implementation             |
+| --------------------------------- | -------------------------- |
+| Main pages                        | 12                         |
+| Interactive coding demonstrations | 7                          |
+| Responsive design                 | Desktop, tablet and mobile |
+| Themes                            | Light and dark             |
+| Dynamic content                   | WordPress REST API         |
+| Hosting                           | GitHub Pages               |
 
-| Resource       | Link                                                                                                |
-| -------------- | --------------------------------------------------------------------------------------------------- |
-| Live Portfolio | [Visit Website](https://upekar.github.io/upeka-portfolio/)                                          |
-| Source Code    | [GitHub Repository](https://github.com/UpekaR/upeka-portfolio)                                      |
-| Assignment     | [The Odin Project](https://www.theodinproject.com/lessons/node-path-advanced-html-and-css-homepage) |
-
-## Development Approach
+## Architecture
 
 ```mermaid
 flowchart TD
-    A[Existing Portfolio] --> B[Responsive Homepage]
-    B --> C[Desktop Layout]
-    B --> D[Tablet Layout]
-    B --> E[Mobile Layout]
-    C --> F[Personal Brand]
-    D --> F
-    E --> F
+    A[Technical Portfolio] --> B[Professional Profile]
+    A --> C[Projects and Research]
+    A --> D[Academic Archive]
+    A --> E[Open Source]
+    A --> F[Journal]
+    F --> G[WordPress REST API]
 ```
 
-## Project Requirements
+## Features
 
-- [ ] Responsive desktop layout
-- [ ] Responsive tablet layout
-- [ ] Responsive mobile layout
-- [ ] Support viewports from 320px to 1920px
-- [ ] CSS Grid and Flexbox
-- [ ] Responsive images
-- [ ] Accessible HTML
-- [ ] Cross-device testing
-- [ ] Updated GitHub Pages deployment
+- Responsive layouts using CSS Grid and Flexbox
+- Semantic HTML and reusable components
+- Persistent light and dark themes
+- Responsive navigation and dropdown menus
+- Searchable project collections
+- Interactive programming demonstrations
+- Dynamic WordPress article integration
+- API error handling and fallback content
+- Keyboard navigation and reduced-motion support
 
-## Design Philosophy
+## Technologies
 
-- Clean and minimal aesthetics
-- White and neutral colour palette
-- Consistent personal branding
-- Accessible and responsive design
-- Real projects and achievements
+HTML5 · CSS3 · JavaScript · REST API · JSON · Git · GitHub Pages
 
-## Repository Strategy
+## Project Links
 
-The implementation is maintained in my dedicated
-personal portfolio repository to avoid duplicating
-source code and maintain a single source of truth.
+- [Live Portfolio](https://upekar.github.io/upeka-portfolio/)
+- [Source Code](https://github.com/UpekaR/upeka-portfolio)
 
-This directory documents the project as part of
-The Odin Project curriculum.
+## Implementation
 
-## Author
-
-**Upeka Rathnayaka**
-
-[GitHub](https://github.com/UpekaR)
+The complete source code is maintained in a dedicated
+repository to avoid duplication and support continued
+development beyond The Odin Project curriculum.
 
 ---
 
-Why build another practice website when I can
-build something that grows with me? 🚀
+Built with curiosity, coffee and code.
